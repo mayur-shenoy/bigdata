@@ -1,0 +1,1390 @@
+$ bash pig/run_all.sh data/processed/youtube.tsv results/benchmarks/outputs/full/pig mapreduce 04_category_views
+Pig 04_category_views (mapreduce)
+WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.
+2026-12-01 08:08:04,561 INFO  [main] pig.ExecTypeProvider (ExecTypeProvider.java:selectExecType(41)) - Trying ExecType : LOCAL
+2026-12-01 08:08:04,565 INFO  [main] pig.ExecTypeProvider (ExecTypeProvider.java:selectExecType(41)) - Trying ExecType : MAPREDUCE
+2026-12-01 08:08:04,565 INFO  [main] pig.ExecTypeProvider (ExecTypeProvider.java:selectExecType(43)) - Picked MAPREDUCE as the ExecType
+2026-12-01 08:08:04,748 [main] INFO  org.apache.pig.Main - Apache Pig version 0.18.0 (r1928472) compiled Sep 15 2025, 02:27:08
+2026-12-01 08:08:04,762 [main] INFO  org.apache.pig.Main - Logging error messages to: /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/pig_1796112484709.log
+2026-12-01 08:08:05,254 [main] WARN  org.apache.hadoop.util.NativeCodeLoader - Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-01 08:08:05,544 [main] INFO  org.apache.pig.impl.util.Utils - Default bootup file /home/mayur/.pigbootup not found
+2026-12-01 08:08:05,666 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:08:05,666 [main] INFO  org.apache.pig.backend.hadoop.executionengine.HExecutionEngine - Connecting to hadoop file system at: file:///
+2026-12-01 08:08:05,734 [main] INFO  org.apache.pig.PigServer - Pig Script ID for the session: PIG-04_category_views.pig-83fa311c-e5aa-4c81-a4d8-f03861e40349
+2026-12-01 08:08:05,734 [main] WARN  org.apache.pig.PigServer - ATS is disabled since yarn.timeline-service.enabled set to false
+2026-12-01 08:08:06,878 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:06,886 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:06,918 [main] INFO  org.apache.pig.tools.pigstats.ScriptState - Pig features used in the script: GROUP_BY,ORDER_BY,LIMIT
+2026-12-01 08:08:06,987 [main] INFO  org.apache.pig.data.SchemaTupleBackend - Key [pig.schematuple] was not set... will not generate code.
+2026-12-01 08:08:07,102 [main] INFO  org.apache.pig.newplan.logical.optimizer.LogicalPlanOptimizer - {RULES_ENABLED=[AddForEach, ColumnMapKeyPrune, FilterConstantCalculator, ForEachConstantCalculator, GroupByConstParallelSetter, LimitOptimizer, LoadTypeCastInserter, MergeFilter, MergeForEach, NestedLimitOptimizer, PartitionFilterOptimizer, PredicatePushdownOptimizer, PushDownForEachFlatten, PushUpFilter, SplitConstantCalculator, SplitFilter, StreamTypeCastInserter]}
+2026-12-01 08:08:07,224 [main] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:07,403 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MRCompiler - File concatenation threshold: 100 optimistic? false
+2026-12-01 08:08:07,451 [main] INFO  org.apache.pig.backend.hadoop.executionengine.util.CombinerOptimizerUtil - Choosing to move algebraic foreach to combiner
+2026-12-01 08:08:07,492 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.SecondaryKeyOptimizerMR - Using Secondary Key Optimization for MapReduce node scope-52
+2026-12-01 08:08:07,516 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MultiQueryOptimizer - MR plan size before optimization: 6
+2026-12-01 08:08:07,516 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MultiQueryOptimizer - Merged 2 map-only splittees.
+2026-12-01 08:08:07,517 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MultiQueryOptimizer - Merged 2 out of total 3 MR operators.
+2026-12-01 08:08:07,517 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MultiQueryOptimizer - MR plan size after optimization: 4
+2026-12-01 08:08:07,965 [main] INFO  org.apache.pig.tools.pigstats.mapreduce.MRScriptState - Pig script settings are added to the job
+2026-12-01 08:08:07,984 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:07,984 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - mapred.job.reduce.markreset.buffer.percent is not set, set to default 0.3
+2026-12-01 08:08:07,984 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:07,989 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.output.compress is deprecated. Instead, use mapreduce.output.fileoutputformat.compress
+2026-12-01 08:08:07,995 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Reduce phase detected, estimating # of required reducers.
+2026-12-01 08:08:07,997 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Using reducer estimator: org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.InputSizeReducerEstimator
+2026-12-01 08:08:08,018 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.InputSizeReducerEstimator - BytesPerReducer=1000000000 maxReducers=999 totalInputFileSize=209049298
+2026-12-01 08:08:08,019 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting Parallelism to 1
+2026-12-01 08:08:08,019 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:08,020 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - This job cannot be converted run in-process
+2026-12-01 08:08:08,056 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:08,293 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/pig-0.18.0.jar to DistributedCache through /tmp/temp1742190926/tmp-346083186/pig-0.18.0.jar
+2026-12-01 08:08:08,293 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:08,331 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/automaton-1.11-8.jar to DistributedCache through /tmp/temp1742190926/tmp614013255/automaton-1.11-8.jar
+2026-12-01 08:08:08,331 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:08,368 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/antlr-runtime-3.4.jar to DistributedCache through /tmp/temp1742190926/tmp1652442415/antlr-runtime-3.4.jar
+2026-12-01 08:08:08,368 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:08,415 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/joda-time-2.14.0.jar to DistributedCache through /tmp/temp1742190926/tmp-976134791/joda-time-2.14.0.jar
+2026-12-01 08:08:08,416 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:08,457 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/RoaringBitmap-shaded-0.7.14.jar to DistributedCache through /tmp/temp1742190926/tmp1499438512/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:08,504 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:08,510 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting up multi store job
+2026-12-01 08:08:08,519 [main] INFO  org.apache.pig.data.SchemaTupleFrontend - Key [pig.schematuple] is false, will not generate code.
+2026-12-01 08:08:08,520 [main] INFO  org.apache.pig.data.SchemaTupleFrontend - Starting process to move generated code to distributed cache
+2026-12-01 08:08:08,522 [main] INFO  org.apache.pig.data.SchemaTupleFrontend - Setting key [pig.schematuple.classes] with classes to deserialize []
+2026-12-01 08:08:08,662 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 1 map-reduce job(s) waiting for submission.
+2026-12-01 08:08:08,664 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:08:08,674 [JobControl] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:08,705 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:08,705 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:08,706 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:08,707 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:08,708 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:08,710 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:08,712 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:08,712 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:08,712 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:08,824 [JobControl] WARN  org.apache.hadoop.mapreduce.JobResourceUploader - No job jar file set.  User classes may not be found. See Job or Job#setJar(String).
+2026-12-01 08:08:08,966 [JobControl] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:08,982 [JobControl] INFO  org.apache.hadoop.mapreduce.lib.input.FileInputFormat - Total input files to process : 1
+2026-12-01 08:08:08,982 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths to process : 1
+2026-12-01 08:08:09,030 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths (combined) to process : 7
+2026-12-01 08:08:09,161 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - number of splits:7
+2026-12-01 08:08:09,254 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:09,254 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:09,255 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:09,382 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Submitting tokens for job: job_local748831538_0001
+2026-12-01 08:08:09,385 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Executing with tokens: []
+2026-12-01 08:08:09,435 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks in file:/tmp/hadoop/mapred/staging/mayur748831538/.staging/job_local748831538_0001/job.xml is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:09,436 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent in file:/tmp/hadoop/mapred/staging/mayur748831538/.staging/job_local748831538_0001/job.xml is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:09,441 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator in file:/tmp/hadoop/mapred/staging/mayur748831538/.staging/job_local748831538_0001/job.xml is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,177 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_f6201187-c7b2-4ab6-a135-bfb91094145d/pig-0.18.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/pig-0.18.0.jar
+2026-12-01 08:08:10,189 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-346083186/pig-0.18.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_f6201187-c7b2-4ab6-a135-bfb91094145d/pig-0.18.0.jar
+2026-12-01 08:08:10,189 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_334d1c50-5651-408f-9926-6daad34da5b4/automaton-1.11-8.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/automaton-1.11-8.jar
+2026-12-01 08:08:10,200 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp614013255/automaton-1.11-8.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_334d1c50-5651-408f-9926-6daad34da5b4/automaton-1.11-8.jar
+2026-12-01 08:08:10,200 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_4c3fc3f7-4207-4a9e-8007-240a47ddcce2/antlr-runtime-3.4.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/antlr-runtime-3.4.jar
+2026-12-01 08:08:10,211 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp1652442415/antlr-runtime-3.4.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_4c3fc3f7-4207-4a9e-8007-240a47ddcce2/antlr-runtime-3.4.jar
+2026-12-01 08:08:10,211 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_1a330c29-f0fb-435d-866e-401d8523ab6e/joda-time-2.14.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/joda-time-2.14.0.jar
+2026-12-01 08:08:10,223 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-976134791/joda-time-2.14.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_1a330c29-f0fb-435d-866e-401d8523ab6e/joda-time-2.14.0.jar
+2026-12-01 08:08:10,223 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_ac63ea44-dffe-48cb-80d2-7ac88a055fd7/RoaringBitmap-shaded-0.7.14.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:10,234 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp1499438512/RoaringBitmap-shaded-0.7.14.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_ac63ea44-dffe-48cb-80d2-7ac88a055fd7/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:10,434 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_f6201187-c7b2-4ab6-a135-bfb91094145d/pig-0.18.0.jar
+2026-12-01 08:08:10,435 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_334d1c50-5651-408f-9926-6daad34da5b4/automaton-1.11-8.jar
+2026-12-01 08:08:10,437 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_4c3fc3f7-4207-4a9e-8007-240a47ddcce2/antlr-runtime-3.4.jar
+2026-12-01 08:08:10,439 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_1a330c29-f0fb-435d-866e-401d8523ab6e/joda-time-2.14.0.jar
+2026-12-01 08:08:10,441 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local748831538_0001_ac63ea44-dffe-48cb-80d2-7ac88a055fd7/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:10,453 [JobControl] INFO  org.apache.hadoop.mapreduce.Job - The url to track the job: http://localhost:8080/
+2026-12-01 08:08:10,454 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - HadoopJobId: job_local748831538_0001
+2026-12-01 08:08:10,454 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Processing aliases g,result,videos
+2026-12-01 08:08:10,454 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - detailed locations: M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:10,457 [Thread-50] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter set in config null
+2026-12-01 08:08:10,474 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 0% complete
+2026-12-01 08:08:10,474 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local748831538_0001]
+2026-12-01 08:08:10,513 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,514 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,515 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:10,515 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:10,516 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,520 [Thread-50] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,522 [Thread-50] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,524 [Thread-50] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,525 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,527 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:10,527 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:10,527 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,528 [Thread-50] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,528 [Thread-50] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,528 [Thread-50] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,529 [Thread-50] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter is org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigOutputCommitter
+2026-12-01 08:08:10,532 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,534 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,736 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000000_0
+2026-12-01 08:08:10,736 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000002_0
+2026-12-01 08:08:10,736 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000001_0
+2026-12-01 08:08:10,736 [Thread-50] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for map tasks
+2026-12-01 08:08:10,811 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,814 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,814 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,815 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,815 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,816 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,816 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,816 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,816 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,818 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,818 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,817 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,818 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,818 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,819 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,820 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,820 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,820 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:10,821 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,820 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,821 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,821 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:10,821 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,822 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:10,865 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:10,865 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:10,865 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:10,880 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 33554432
+Input split[0]:
+   Length = 33554432
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:10,880 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 33554432
+Input split[0]:
+   Length = 33554432
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:10,880 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 33554432
+Input split[0]:
+   Length = 33554432
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:10,898 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,898 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,898 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:10,904 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:10,904 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:10,904 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:10,916 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:67108864+33554432
+2026-12-01 08:08:10,916 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:33554432+33554432
+2026-12-01 08:08:10,916 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:0+33554432
+2026-12-01 08:08:11,002 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:11,002 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:11,003 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:11,003 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:11,004 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:11,003 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:11,064 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:11,064 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:11,064 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:11,065 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:11,065 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:11,064 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:11,065 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:11,065 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:11,066 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:11,077 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:11,078 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:11,078 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:11,095 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:11,095 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:11,095 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:11,098 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.data.SchemaTupleBackend - Key [pig.schematuple] was not set... will not generate code.
+2026-12-01 08:08:11,098 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.data.SchemaTupleBackend - Key [pig.schematuple] was not set... will not generate code.
+2026-12-01 08:08:11,098 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.data.SchemaTupleBackend - Key [pig.schematuple] was not set... will not generate code.
+2026-12-01 08:08:11,110 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:11,110 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:11,110 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:14,518 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:14,518 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:14,519 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:14,519 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:14,519 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 16884390; bufvoid = 67108864
+2026-12-01 08:08:14,519 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:14,519 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:14,519 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:14,520 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 16882466; bufvoid = 67108864
+2026-12-01 08:08:14,520 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:14,520 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:14,521 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 16883783; bufvoid = 67108864
+2026-12-01 08:08:14,523 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 13521316(54085264); length = 3255897/4194304
+2026-12-01 08:08:14,523 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 13521632(54086528); length = 3255581/4194304
+2026-12-01 08:08:14,523 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 13521276(54085104); length = 3255937/4194304
+2026-12-01 08:08:14,808 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigCombiner$Combine - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:15,235 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:15,254 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:15,260 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:15,327 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000002_0 is done. And is in the process of committing
+2026-12-01 08:08:15,327 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000001_0 is done. And is in the process of committing
+2026-12-01 08:08:15,333 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:15,351 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:15,352 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000000_0' done.
+2026-12-01 08:08:15,353 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:15,353 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000001_0' done.
+2026-12-01 08:08:15,353 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:15,353 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000002_0' done.
+2026-12-01 08:08:15,383 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000001_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=106858228
+		FILE: Number of bytes written=13336836
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813975
+		Map output records=813975
+		Map output bytes=16883783
+		Map output materialized bytes=494
+		Input split bytes=442
+		Combine input records=813975
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=74
+		Total committed heap usage (bytes)=528482304
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:15,383 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000000_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=106858228
+		FILE: Number of bytes written=13336836
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813896
+		Map output records=813896
+		Map output bytes=16884390
+		Map output materialized bytes=492
+		Input split bytes=442
+		Combine input records=813896
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=74
+		Total committed heap usage (bytes)=528482304
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:15,383 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000002_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=106858228
+		FILE: Number of bytes written=13336836
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813985
+		Map output records=813985
+		Map output bytes=16882466
+		Map output materialized bytes=488
+		Input split bytes=442
+		Combine input records=813985
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=74
+		Total committed heap usage (bytes)=528482304
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:15,384 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000000_0
+2026-12-01 08:08:15,383 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000001_0
+2026-12-01 08:08:15,384 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000003_0
+2026-12-01 08:08:15,384 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000002_0
+2026-12-01 08:08:15,384 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000004_0
+2026-12-01 08:08:15,385 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000005_0
+2026-12-01 08:08:15,386 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,389 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,389 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,389 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:15,389 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:15,390 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:15,390 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:15,390 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:15,391 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:15,391 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:15,391 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:15,391 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:15,391 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:15,391 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:15,392 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:15,392 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:15,392 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:15,392 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:15,393 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,393 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,393 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,395 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:15,395 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:15,395 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:15,395 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:15,395 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:15,395 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:15,396 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:15,396 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:15,396 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:15,397 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:15,397 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:15,397 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:15,398 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 33554432
+Input split[0]:
+   Length = 33554432
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:15,398 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 33554432
+Input split[0]:
+   Length = 33554432
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:15,398 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 33554432
+Input split[0]:
+   Length = 33554432
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:15,401 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,401 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,402 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:15,406 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:15,406 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:15,406 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:15,407 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:167772160+33554432
+2026-12-01 08:08:15,407 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:100663296+33554432
+2026-12-01 08:08:15,407 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:134217728+33554432
+2026-12-01 08:08:15,416 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:15,418 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:15,418 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:15,419 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:15,419 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:15,418 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:15,420 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:15,420 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:15,420 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:15,420 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:15,419 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:15,420 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:15,421 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:15,421 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:15,421 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:15,421 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:15,421 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:15,423 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:15,437 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:15,437 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:15,437 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:15,438 [LocalJobRunner Map Task Executor #1] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:15,438 [LocalJobRunner Map Task Executor #2] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:15,438 [LocalJobRunner Map Task Executor #0] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:15,441 [LocalJobRunner Map Task Executor #1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:15,441 [LocalJobRunner Map Task Executor #2] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:15,441 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:15,501 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 12% complete
+2026-12-01 08:08:15,501 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local748831538_0001]
+2026-12-01 08:08:18,650 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:18,651 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:18,651 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:18,651 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 16883659; bufvoid = 67108864
+2026-12-01 08:08:18,651 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 13521584(54086336); length = 3255629/4194304
+2026-12-01 08:08:18,679 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:18,679 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:18,679 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:18,679 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 16883969; bufvoid = 67108864
+2026-12-01 08:08:18,679 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 13521764(54087056); length = 3255449/4194304
+2026-12-01 08:08:18,684 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:18,684 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:18,684 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:18,684 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 16885139; bufvoid = 67108864
+2026-12-01 08:08:18,685 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 13521856(54087424); length = 3255357/4194304
+2026-12-01 08:08:19,020 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:19,042 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:19,054 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:19,086 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000003_0 is done. And is in the process of committing
+2026-12-01 08:08:19,104 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:19,104 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000003_0' done.
+2026-12-01 08:08:19,105 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000003_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=207538615
+		FILE: Number of bytes written=13338398
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813863
+		Map output records=813863
+		Map output bytes=16883969
+		Map output materialized bytes=522
+		Input split bytes=442
+		Combine input records=813863
+		Combine output records=19
+		Spilled Records=19
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=47
+		Total committed heap usage (bytes)=675282944
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:19,105 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000003_0
+2026-12-01 08:08:19,105 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_m_000006_0
+2026-12-01 08:08:19,107 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:19,108 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:19,109 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:19,110 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:19,110 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:19,110 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:19,110 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:19,112 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:19,112 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:19,112 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:19,113 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:19,114 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000004_0 is done. And is in the process of committing
+2026-12-01 08:08:19,114 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 7722706
+Input split[0]:
+   Length = 7722706
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:19,116 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:19,119 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000005_0 is done. And is in the process of committing
+2026-12-01 08:08:19,120 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.builtin.PigStorage - Using PigTextInputFormat
+2026-12-01 08:08:19,120 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:201326592+7722706
+2026-12-01 08:08:19,138 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:19,138 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:19,138 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:19,139 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:19,139 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:19,140 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:19,140 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:19,140 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000005_0' done.
+2026-12-01 08:08:19,141 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000005_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=207539192
+		FILE: Number of bytes written=13338462
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813840
+		Map output records=813840
+		Map output bytes=16885139
+		Map output materialized bytes=516
+		Input split bytes=442
+		Combine input records=813840
+		Combine output records=19
+		Spilled Records=19
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=47
+		Total committed heap usage (bytes)=675282944
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:19,141 [LocalJobRunner Map Task Executor #2] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000005_0
+2026-12-01 08:08:19,143 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:19,144 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000004_0' done.
+2026-12-01 08:08:19,144 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000004_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=207539192
+		FILE: Number of bytes written=13338462
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813908
+		Map output records=813908
+		Map output bytes=16883659
+		Map output materialized bytes=492
+		Input split bytes=442
+		Combine input records=813908
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=47
+		Total committed heap usage (bytes)=675282944
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:19,144 [LocalJobRunner Map Task Executor #1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000004_0
+2026-12-01 08:08:19,156 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:19,157 [LocalJobRunner Map Task Executor #0] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:19,159 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:19,863 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:19,863 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:19,863 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:19,864 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 3887885; bufvoid = 67108864
+2026-12-01 08:08:19,864 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 16028200(64112800); length = 749013/4194304
+2026-12-01 08:08:20,019 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:20,111 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_m_000006_0 is done. And is in the process of committing
+2026-12-01 08:08:20,140 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:20,140 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_m_000006_0' done.
+2026-12-01 08:08:20,140 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_m_000006_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=215261898
+		FILE: Number of bytes written=13338944
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=187254
+		Map output records=187254
+		Map output bytes=3887885
+		Map output materialized bytes=450
+		Input split bytes=442
+		Combine input records=187254
+		Combine output records=17
+		Spilled Records=17
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=5
+		Total committed heap usage (bytes)=440401920
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:20,140 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_m_000006_0
+2026-12-01 08:08:20,141 [Thread-50] INFO  org.apache.hadoop.mapred.LocalJobRunner - map task executor complete.
+2026-12-01 08:08:20,146 [Thread-50] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for reduce tasks
+2026-12-01 08:08:20,146 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local748831538_0001_r_000000_0
+2026-12-01 08:08:20,168 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:20,168 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:20,169 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:20,170 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:20,170 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:20,170 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:20,171 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:20,172 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:20,172 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:20,173 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:20,173 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:20,174 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:20,175 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:20,189 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.ReduceTask - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@768c1093
+2026-12-01 08:08:20,193 [pool-4-thread-1] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:20,237 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - MergerManager: memoryLimit=1835008000, maxSingleShuffleLimit=458752000, mergeThreshold=1211105280, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:08:20,240 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - attempt_local748831538_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:08:20,371 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000000_0 decomp: 488 len: 492 to MEMORY
+2026-12-01 08:08:20,391 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 488 bytes from map-output for attempt_local748831538_0001_m_000000_0
+2026-12-01 08:08:20,397 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 488, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->488
+2026-12-01 08:08:20,463 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000003_0 decomp: 518 len: 522 to MEMORY
+2026-12-01 08:08:20,479 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 518 bytes from map-output for attempt_local748831538_0001_m_000003_0
+2026-12-01 08:08:20,481 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 518, inMemoryMapOutputs.size() -> 2, commitMemory -> 488, usedMemory ->1006
+2026-12-01 08:08:20,542 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000006_0 decomp: 446 len: 450 to MEMORY
+2026-12-01 08:08:20,558 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 446 bytes from map-output for attempt_local748831538_0001_m_000006_0
+2026-12-01 08:08:20,559 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 446, inMemoryMapOutputs.size() -> 3, commitMemory -> 1006, usedMemory ->1452
+2026-12-01 08:08:20,620 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000001_0 decomp: 490 len: 494 to MEMORY
+2026-12-01 08:08:20,637 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 490 bytes from map-output for attempt_local748831538_0001_m_000001_0
+2026-12-01 08:08:20,639 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 490, inMemoryMapOutputs.size() -> 4, commitMemory -> 1452, usedMemory ->1942
+2026-12-01 08:08:20,700 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000004_0 decomp: 488 len: 492 to MEMORY
+2026-12-01 08:08:20,717 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 488 bytes from map-output for attempt_local748831538_0001_m_000004_0
+2026-12-01 08:08:20,718 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 488, inMemoryMapOutputs.size() -> 5, commitMemory -> 1942, usedMemory ->2430
+2026-12-01 08:08:20,778 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000005_0 decomp: 512 len: 516 to MEMORY
+2026-12-01 08:08:20,794 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 512 bytes from map-output for attempt_local748831538_0001_m_000005_0
+2026-12-01 08:08:20,795 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 512, inMemoryMapOutputs.size() -> 6, commitMemory -> 2430, usedMemory ->2942
+2026-12-01 08:08:20,855 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#1 about to shuffle output of map attempt_local748831538_0001_m_000002_0 decomp: 484 len: 488 to MEMORY
+2026-12-01 08:08:20,871 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 484 bytes from map-output for attempt_local748831538_0001_m_000002_0
+2026-12-01 08:08:20,872 [localfetcher#1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 484, inMemoryMapOutputs.size() -> 7, commitMemory -> 2942, usedMemory ->3426
+2026-12-01 08:08:20,872 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - EventFetcher is interrupted.. Returning
+2026-12-01 08:08:20,873 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 7 / 7 copied.
+2026-12-01 08:08:20,874 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - finalMerge called with 7 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:08:20,951 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 7 sorted segments
+2026-12-01 08:08:20,952 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 7 segments left of total size: 3356 bytes
+2026-12-01 08:08:20,986 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merged 7 segments, 3426 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:08:21,017 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 1 files, 3418 bytes from disk
+2026-12-01 08:08:21,019 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:08:21,019 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:21,037 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 3404 bytes
+2026-12-01 08:08:21,037 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 7 / 7 copied.
+2026-12-01 08:08:21,044 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,044 [pool-4-thread-1] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:21,045 [pool-4-thread-1] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:21,047 [pool-4-thread-1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigMapReduce$Reduce - Aliases being processed per job phase (AliasName[line,offset]): M: videos[1,9],videos[-1,-1],result[3,9],g[2,4] C: result[3,9],g[2,4] R: result[3,9]
+2026-12-01 08:08:21,048 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:21,048 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,049 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,049 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,050 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:21,050 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:21,050 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:21,180 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:21,181 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,182 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:21,182 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:21,182 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:21,247 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local748831538_0001_r_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:21,248 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,249 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,249 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,266 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,267 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 7 / 7 copied.
+2026-12-01 08:08:21,267 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Task - Task attempt_local748831538_0001_r_000000_0 is allowed to commit now
+2026-12-01 08:08:21,268 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,268 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,269 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,370 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - Saved output of task 'attempt_local748831538_0001_r_000000_0' to file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/pig/04_category_views_stage1
+2026-12-01 08:08:21,372 [pool-4-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:21,373 [pool-4-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - Saved output of task 'attempt_local748831538_0001_r_000000_0' to file:/tmp/temp1742190926/tmp-607631984
+2026-12-01 08:08:21,373 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce > reduce
+2026-12-01 08:08:21,374 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local748831538_0001_r_000000_0' done.
+2026-12-01 08:08:21,374 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local748831538_0001_r_000000_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=215268994
+		FILE: Number of bytes written=13343298
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=19
+		Reduce shuffle bytes=3454
+		Reduce input records=127
+		Reduce output records=0
+		Spilled Records=127
+		Shuffled Maps =7
+		Failed Shuffles=0
+		Merged Map outputs=7
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	MultiStoreCounters
+		Output records in _0_04_category_views_stage1=19
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=0
+2026-12-01 08:08:21,374 [pool-4-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local748831538_0001_r_000000_0
+2026-12-01 08:08:21,375 [Thread-50] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce task executor complete.
+2026-12-01 08:08:21,504 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 25% complete
+2026-12-01 08:08:21,505 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local748831538_0001]
+2026-12-01 08:08:21,697 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:21,697 [Thread-50] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:25,963 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:25,971 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:25,972 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:08:25,972 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:25,973 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:26,033 [main] INFO  org.apache.pig.tools.pigstats.JobStats - using output size reader: org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.FileBasedOutputSizeReader
+2026-12-01 08:08:26,086 [main] INFO  org.apache.pig.tools.pigstats.mapreduce.MRScriptState - Pig script settings are added to the job
+2026-12-01 08:08:26,086 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:26,086 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - mapred.job.reduce.markreset.buffer.percent is not set, set to default 0.3
+2026-12-01 08:08:26,087 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:26,087 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.output.compress is deprecated. Instead, use mapreduce.output.fileoutputformat.compress
+2026-12-01 08:08:26,088 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Reduce phase detected, estimating # of required reducers.
+2026-12-01 08:08:26,088 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Using reducer estimator: org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.InputSizeReducerEstimator
+2026-12-01 08:08:26,089 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.InputSizeReducerEstimator - BytesPerReducer=1000000000 maxReducers=999 totalInputFileSize=463
+2026-12-01 08:08:26,091 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting Parallelism to 1
+2026-12-01 08:08:26,091 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:26,091 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - This job cannot be converted run in-process
+2026-12-01 08:08:26,100 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:26,228 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/pig-0.18.0.jar to DistributedCache through /tmp/temp1742190926/tmp-1691366096/pig-0.18.0.jar
+2026-12-01 08:08:26,229 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:26,265 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/automaton-1.11-8.jar to DistributedCache through /tmp/temp1742190926/tmp-1423036610/automaton-1.11-8.jar
+2026-12-01 08:08:26,265 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:26,301 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/antlr-runtime-3.4.jar to DistributedCache through /tmp/temp1742190926/tmp145894301/antlr-runtime-3.4.jar
+2026-12-01 08:08:26,301 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:26,346 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/joda-time-2.14.0.jar to DistributedCache through /tmp/temp1742190926/tmp-1189739962/joda-time-2.14.0.jar
+2026-12-01 08:08:26,347 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:26,386 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/RoaringBitmap-shaded-0.7.14.jar to DistributedCache through /tmp/temp1742190926/tmp709899356/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:26,401 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting up single store job
+2026-12-01 08:08:26,422 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 1 map-reduce job(s) waiting for submission.
+2026-12-01 08:08:26,423 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:08:26,425 [JobControl] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:26,427 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:26,428 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:26,428 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:26,482 [JobControl] WARN  org.apache.hadoop.mapreduce.JobResourceUploader - No job jar file set.  User classes may not be found. See Job or Job#setJar(String).
+2026-12-01 08:08:26,636 [JobControl] INFO  org.apache.hadoop.mapreduce.lib.input.FileInputFormat - Total input files to process : 1
+2026-12-01 08:08:26,636 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths to process : 1
+2026-12-01 08:08:26,637 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths (combined) to process : 1
+2026-12-01 08:08:26,718 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - number of splits:1
+2026-12-01 08:08:26,761 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:26,762 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:26,768 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Submitting tokens for job: job_local394993690_0002
+2026-12-01 08:08:26,768 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Executing with tokens: []
+2026-12-01 08:08:26,803 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks in file:/tmp/hadoop/mapred/staging/mayur394993690/.staging/job_local394993690_0002/job.xml is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:26,804 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent in file:/tmp/hadoop/mapred/staging/mayur394993690/.staging/job_local394993690_0002/job.xml is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:27,254 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_01455b81-5af0-4c2b-abad-8dccb04705a8/pig-0.18.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/pig-0.18.0.jar
+2026-12-01 08:08:27,265 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-1691366096/pig-0.18.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_01455b81-5af0-4c2b-abad-8dccb04705a8/pig-0.18.0.jar
+2026-12-01 08:08:27,265 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_629aff8d-7cbf-47b1-acc8-605ac36ccd36/automaton-1.11-8.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/automaton-1.11-8.jar
+2026-12-01 08:08:27,276 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-1423036610/automaton-1.11-8.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_629aff8d-7cbf-47b1-acc8-605ac36ccd36/automaton-1.11-8.jar
+2026-12-01 08:08:27,276 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_29591f85-ecff-4ba9-92c0-bfc46d6ca0c8/antlr-runtime-3.4.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/antlr-runtime-3.4.jar
+2026-12-01 08:08:27,286 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp145894301/antlr-runtime-3.4.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_29591f85-ecff-4ba9-92c0-bfc46d6ca0c8/antlr-runtime-3.4.jar
+2026-12-01 08:08:27,287 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_df94a73f-5c7d-40c8-97ad-7a7d11a2f212/joda-time-2.14.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/joda-time-2.14.0.jar
+2026-12-01 08:08:27,297 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-1189739962/joda-time-2.14.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_df94a73f-5c7d-40c8-97ad-7a7d11a2f212/joda-time-2.14.0.jar
+2026-12-01 08:08:27,297 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_dadaaac5-de30-4776-8ae5-ac86ee3e388f/RoaringBitmap-shaded-0.7.14.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:27,308 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp709899356/RoaringBitmap-shaded-0.7.14.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_dadaaac5-de30-4776-8ae5-ac86ee3e388f/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:27,495 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_01455b81-5af0-4c2b-abad-8dccb04705a8/pig-0.18.0.jar
+2026-12-01 08:08:27,496 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_629aff8d-7cbf-47b1-acc8-605ac36ccd36/automaton-1.11-8.jar
+2026-12-01 08:08:27,498 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_29591f85-ecff-4ba9-92c0-bfc46d6ca0c8/antlr-runtime-3.4.jar
+2026-12-01 08:08:27,500 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_df94a73f-5c7d-40c8-97ad-7a7d11a2f212/joda-time-2.14.0.jar
+2026-12-01 08:08:27,502 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local394993690_0002_dadaaac5-de30-4776-8ae5-ac86ee3e388f/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:27,503 [JobControl] INFO  org.apache.hadoop.mapreduce.Job - The url to track the job: http://localhost:8080/
+2026-12-01 08:08:27,503 [Thread-206] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter set in config null
+2026-12-01 08:08:27,503 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - HadoopJobId: job_local394993690_0002
+2026-12-01 08:08:27,503 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Processing aliases ranked
+2026-12-01 08:08:27,503 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - detailed locations: M: ranked[5,9] C:  R: 
+2026-12-01 08:08:27,506 [Thread-206] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:27,508 [Thread-206] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:27,508 [Thread-206] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:27,508 [Thread-206] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:27,508 [Thread-206] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:27,509 [Thread-206] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:27,509 [Thread-206] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter is org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigOutputCommitter
+2026-12-01 08:08:27,544 [Thread-206] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for map tasks
+2026-12-01 08:08:27,545 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local394993690_0002_m_000000_0
+2026-12-01 08:08:27,583 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:27,584 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:27,584 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:27,585 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:27,585 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:27,590 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 463
+Input split[0]:
+   Length = 463
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:27,597 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:27,603 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/tmp/temp1742190926/tmp-607631984/part-r-00000:0+463
+2026-12-01 08:08:27,605 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:27,605 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:27,605 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:27,606 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:27,606 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:27,611 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:27,615 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:27,615 [LocalJobRunner Map Task Executor #0] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:27,616 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: ranked[5,9] C:  R: 
+2026-12-01 08:08:27,631 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:27,632 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:27,632 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:27,632 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 1115; bufvoid = 67108864
+2026-12-01 08:08:27,633 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 16777140(67108560); length = 73/4194304
+2026-12-01 08:08:27,758 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:27,862 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local394993690_0002_m_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:27,890 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:27,893 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local394993690_0002_m_000000_0' done.
+2026-12-01 08:08:27,893 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local394993690_0002_m_000000_0: Counters: 17
+	File System Counters
+		FILE: Number of bytes read=221443979
+		FILE: Number of bytes written=26656799
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=19
+		Map output records=19
+		Map output bytes=1115
+		Map output materialized bytes=1159
+		Input split bytes=378
+		Combine input records=0
+		Spilled Records=19
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:27,893 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local394993690_0002_m_000000_0
+2026-12-01 08:08:27,894 [Thread-206] INFO  org.apache.hadoop.mapred.LocalJobRunner - map task executor complete.
+2026-12-01 08:08:27,894 [Thread-206] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for reduce tasks
+2026-12-01 08:08:27,894 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local394993690_0002_r_000000_0
+2026-12-01 08:08:27,902 [pool-7-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:27,904 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:27,904 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:27,904 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:27,905 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:27,905 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.ReduceTask - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@50ece21c
+2026-12-01 08:08:27,906 [pool-7-thread-1] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:27,907 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - MergerManager: memoryLimit=1835008000, maxSingleShuffleLimit=458752000, mergeThreshold=1211105280, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:08:27,908 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - attempt_local394993690_0002_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:08:27,944 [localfetcher#2] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#2 about to shuffle output of map attempt_local394993690_0002_m_000000_0 decomp: 1155 len: 1159 to MEMORY
+2026-12-01 08:08:27,960 [localfetcher#2] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 1155 bytes from map-output for attempt_local394993690_0002_m_000000_0
+2026-12-01 08:08:27,961 [localfetcher#2] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 1155, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->1155
+2026-12-01 08:08:27,961 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - EventFetcher is interrupted.. Returning
+2026-12-01 08:08:27,964 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:27,965 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - finalMerge called with 1 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:08:28,006 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 37% complete
+2026-12-01 08:08:28,007 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local394993690_0002]
+2026-12-01 08:08:28,030 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:28,030 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 1126 bytes
+2026-12-01 08:08:28,062 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merged 1 segments, 1155 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:08:28,090 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 1 files, 1159 bytes from disk
+2026-12-01 08:08:28,090 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:08:28,090 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:28,106 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 1126 bytes
+2026-12-01 08:08:28,106 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:28,108 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:28,108 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:28,108 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:28,150 [pool-7-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:28,150 [pool-7-thread-1] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:28,151 [pool-7-thread-1] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:28,153 [pool-7-thread-1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigMapReduce$Reduce - Aliases being processed per job phase (AliasName[line,offset]): M: ranked[5,9] C:  R: 
+2026-12-01 08:08:28,173 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local394993690_0002_r_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:28,174 [pool-7-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:28,175 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:28,175 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Task - Task attempt_local394993690_0002_r_000000_0 is allowed to commit now
+2026-12-01 08:08:28,176 [pool-7-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:28,177 [pool-7-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - Saved output of task 'attempt_local394993690_0002_r_000000_0' to file:/tmp/temp1742190926/tmp296576315
+2026-12-01 08:08:28,178 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce > reduce
+2026-12-01 08:08:28,178 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local394993690_0002_r_000000_0' done.
+2026-12-01 08:08:28,178 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local394993690_0002_r_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=221446329
+		FILE: Number of bytes written=26658047
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=1
+		Reduce shuffle bytes=1159
+		Reduce input records=19
+		Reduce output records=1
+		Spilled Records=19
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=0
+2026-12-01 08:08:28,179 [pool-7-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local394993690_0002_r_000000_0
+2026-12-01 08:08:28,179 [Thread-206] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce task executor complete.
+2026-12-01 08:08:28,507 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 50% complete
+2026-12-01 08:08:28,508 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local394993690_0002]
+2026-12-01 08:08:32,516 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:32,518 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:32,519 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:08:32,519 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:32,520 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:32,523 [main] INFO  org.apache.pig.tools.pigstats.mapreduce.MRScriptState - Pig script settings are added to the job
+2026-12-01 08:08:32,524 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:32,524 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - mapred.job.reduce.markreset.buffer.percent is not set, set to default 0.3
+2026-12-01 08:08:32,524 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:32,524 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.output.compress is deprecated. Instead, use mapreduce.output.fileoutputformat.compress
+2026-12-01 08:08:32,525 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Reduce phase detected, estimating # of required reducers.
+2026-12-01 08:08:32,525 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting Parallelism to 1
+2026-12-01 08:08:32,525 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:32,526 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - This job cannot be converted run in-process
+2026-12-01 08:08:32,538 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:32,674 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/pig-0.18.0.jar to DistributedCache through /tmp/temp1742190926/tmp1894250662/pig-0.18.0.jar
+2026-12-01 08:08:32,674 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:32,715 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/automaton-1.11-8.jar to DistributedCache through /tmp/temp1742190926/tmp-1578751753/automaton-1.11-8.jar
+2026-12-01 08:08:32,715 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:32,752 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/antlr-runtime-3.4.jar to DistributedCache through /tmp/temp1742190926/tmp253844622/antlr-runtime-3.4.jar
+2026-12-01 08:08:32,753 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:32,800 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/joda-time-2.14.0.jar to DistributedCache through /tmp/temp1742190926/tmp683178122/joda-time-2.14.0.jar
+2026-12-01 08:08:32,800 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:32,840 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/RoaringBitmap-shaded-0.7.14.jar to DistributedCache through /tmp/temp1742190926/tmp-297404670/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:32,853 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting up single store job
+2026-12-01 08:08:32,870 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 1 map-reduce job(s) waiting for submission.
+2026-12-01 08:08:32,871 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:08:32,873 [JobControl] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:32,876 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:32,877 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:32,877 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:32,929 [JobControl] WARN  org.apache.hadoop.mapreduce.JobResourceUploader - No job jar file set.  User classes may not be found. See Job or Job#setJar(String).
+2026-12-01 08:08:33,084 [JobControl] INFO  org.apache.hadoop.mapreduce.lib.input.FileInputFormat - Total input files to process : 1
+2026-12-01 08:08:33,084 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths to process : 1
+2026-12-01 08:08:33,084 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths (combined) to process : 1
+2026-12-01 08:08:33,165 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - number of splits:1
+2026-12-01 08:08:33,209 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:33,209 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:33,223 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Submitting tokens for job: job_local980905684_0003
+2026-12-01 08:08:33,223 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Executing with tokens: []
+2026-12-01 08:08:33,258 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks in file:/tmp/hadoop/mapred/staging/mayur980905684/.staging/job_local980905684_0003/job.xml is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:33,258 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent in file:/tmp/hadoop/mapred/staging/mayur980905684/.staging/job_local980905684_0003/job.xml is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:33,742 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_eb2f016e-8529-4d61-be54-63f577a10a1a/pig-0.18.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/pig-0.18.0.jar
+2026-12-01 08:08:33,753 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp1894250662/pig-0.18.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_eb2f016e-8529-4d61-be54-63f577a10a1a/pig-0.18.0.jar
+2026-12-01 08:08:33,753 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_13a3a8a2-9f2a-4057-9256-3a4719141fa3/automaton-1.11-8.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/automaton-1.11-8.jar
+2026-12-01 08:08:33,765 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-1578751753/automaton-1.11-8.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_13a3a8a2-9f2a-4057-9256-3a4719141fa3/automaton-1.11-8.jar
+2026-12-01 08:08:33,765 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_430c8a03-3450-4570-872d-a7c2b5afbcb6/antlr-runtime-3.4.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/antlr-runtime-3.4.jar
+2026-12-01 08:08:33,776 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp253844622/antlr-runtime-3.4.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_430c8a03-3450-4570-872d-a7c2b5afbcb6/antlr-runtime-3.4.jar
+2026-12-01 08:08:33,776 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_bc7bdfe9-5323-42a7-9d05-e6c1af5bb581/joda-time-2.14.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/joda-time-2.14.0.jar
+2026-12-01 08:08:33,786 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp683178122/joda-time-2.14.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_bc7bdfe9-5323-42a7-9d05-e6c1af5bb581/joda-time-2.14.0.jar
+2026-12-01 08:08:33,787 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_95f575f0-73d9-4361-90fb-bef85b2a390e/RoaringBitmap-shaded-0.7.14.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:33,798 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-297404670/RoaringBitmap-shaded-0.7.14.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_95f575f0-73d9-4361-90fb-bef85b2a390e/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:33,798 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_655b68d9-5b29-4018-bf87-a3af01f8374c/tmp296576315 <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/pigsample_1014565006_1796112512858
+2026-12-01 08:08:33,809 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp296576315 as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_655b68d9-5b29-4018-bf87-a3af01f8374c/tmp296576315
+2026-12-01 08:08:33,982 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_eb2f016e-8529-4d61-be54-63f577a10a1a/pig-0.18.0.jar
+2026-12-01 08:08:33,984 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_13a3a8a2-9f2a-4057-9256-3a4719141fa3/automaton-1.11-8.jar
+2026-12-01 08:08:33,986 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_430c8a03-3450-4570-872d-a7c2b5afbcb6/antlr-runtime-3.4.jar
+2026-12-01 08:08:33,988 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_bc7bdfe9-5323-42a7-9d05-e6c1af5bb581/joda-time-2.14.0.jar
+2026-12-01 08:08:33,989 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local980905684_0003_95f575f0-73d9-4361-90fb-bef85b2a390e/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:33,990 [JobControl] INFO  org.apache.hadoop.mapreduce.Job - The url to track the job: http://localhost:8080/
+2026-12-01 08:08:33,990 [Thread-327] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter set in config null
+2026-12-01 08:08:33,990 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - HadoopJobId: job_local980905684_0003
+2026-12-01 08:08:33,991 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Processing aliases ranked
+2026-12-01 08:08:33,991 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - detailed locations: M: ranked[5,9] C:  R: 
+2026-12-01 08:08:33,993 [Thread-327] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:33,995 [Thread-327] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:33,995 [Thread-327] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:33,995 [Thread-327] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:33,995 [Thread-327] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:33,996 [Thread-327] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:33,996 [Thread-327] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter is org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigOutputCommitter
+2026-12-01 08:08:34,030 [Thread-327] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for map tasks
+2026-12-01 08:08:34,030 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local980905684_0003_m_000000_0
+2026-12-01 08:08:34,066 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:34,067 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:34,068 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:34,068 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:34,068 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:34,075 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 463
+Input split[0]:
+   Length = 463
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:34,082 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:34,085 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/tmp/temp1742190926/tmp-607631984/part-r-00000:0+463
+2026-12-01 08:08:34,087 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:34,087 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:34,087 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:34,087 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:34,088 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:34,089 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:34,102 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:34,103 [LocalJobRunner Map Task Executor #0] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:34,104 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: ranked[5,9] C:  R: 
+2026-12-01 08:08:34,105 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:34,106 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:34,106 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:34,106 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 548; bufvoid = 67108864
+2026-12-01 08:08:34,106 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 16777140(67108560); length = 73/4194304
+2026-12-01 08:08:34,222 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:34,317 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local980905684_0003_m_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:34,345 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:34,345 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local980905684_0003_m_000000_0' done.
+2026-12-01 08:08:34,345 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local980905684_0003_m_000000_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=227621419
+		FILE: Number of bytes written=39977711
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=19
+		Map output records=19
+		Map output bytes=548
+		Map output materialized bytes=310
+		Input split bytes=378
+		Combine input records=19
+		Combine output records=10
+		Spilled Records=10
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:34,346 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local980905684_0003_m_000000_0
+2026-12-01 08:08:34,346 [Thread-327] INFO  org.apache.hadoop.mapred.LocalJobRunner - map task executor complete.
+2026-12-01 08:08:34,347 [Thread-327] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for reduce tasks
+2026-12-01 08:08:34,347 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local980905684_0003_r_000000_0
+2026-12-01 08:08:34,355 [pool-10-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:34,356 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:34,357 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:34,357 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:34,358 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:34,358 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.ReduceTask - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@72f699af
+2026-12-01 08:08:34,358 [pool-10-thread-1] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:34,359 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - MergerManager: memoryLimit=1835008000, maxSingleShuffleLimit=458752000, mergeThreshold=1211105280, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:08:34,360 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - attempt_local980905684_0003_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:08:34,395 [localfetcher#3] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#3 about to shuffle output of map attempt_local980905684_0003_m_000000_0 decomp: 306 len: 310 to MEMORY
+2026-12-01 08:08:34,411 [localfetcher#3] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 306 bytes from map-output for attempt_local980905684_0003_m_000000_0
+2026-12-01 08:08:34,412 [localfetcher#3] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 306, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->306
+2026-12-01 08:08:34,412 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - EventFetcher is interrupted.. Returning
+2026-12-01 08:08:34,413 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:34,413 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - finalMerge called with 1 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:08:34,476 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:34,476 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 284 bytes
+2026-12-01 08:08:34,494 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 62% complete
+2026-12-01 08:08:34,494 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local980905684_0003]
+2026-12-01 08:08:34,507 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merged 1 segments, 306 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:08:34,534 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 1 files, 310 bytes from disk
+2026-12-01 08:08:34,534 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:08:34,534 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:34,550 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 284 bytes
+2026-12-01 08:08:34,550 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:34,551 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:34,552 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:34,552 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:34,594 [pool-10-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:34,594 [pool-10-thread-1] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:34,594 [pool-10-thread-1] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:34,595 [pool-10-thread-1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigMapReduce$Reduce - Aliases being processed per job phase (AliasName[line,offset]): M: ranked[5,9] C:  R: 
+2026-12-01 08:08:34,606 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local980905684_0003_r_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:34,607 [pool-10-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:34,608 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:34,608 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Task - Task attempt_local980905684_0003_r_000000_0 is allowed to commit now
+2026-12-01 08:08:34,609 [pool-10-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:34,610 [pool-10-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - Saved output of task 'attempt_local980905684_0003_r_000000_0' to file:/tmp/temp1742190926/tmp-195525237
+2026-12-01 08:08:34,610 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce > reduce
+2026-12-01 08:08:34,610 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local980905684_0003_r_000000_0' done.
+2026-12-01 08:08:34,611 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local980905684_0003_r_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=227622071
+		FILE: Number of bytes written=39978277
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=10
+		Reduce shuffle bytes=310
+		Reduce input records=10
+		Reduce output records=10
+		Spilled Records=10
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=0
+2026-12-01 08:08:34,611 [pool-10-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local980905684_0003_r_000000_0
+2026-12-01 08:08:34,611 [Thread-327] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce task executor complete.
+2026-12-01 08:08:34,995 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 75% complete
+2026-12-01 08:08:34,995 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local980905684_0003]
+2026-12-01 08:08:39,003 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:39,005 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:39,006 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:08:39,006 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:39,007 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:39,009 [main] INFO  org.apache.pig.tools.pigstats.mapreduce.MRScriptState - Pig script settings are added to the job
+2026-12-01 08:08:39,010 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:39,010 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - mapred.job.reduce.markreset.buffer.percent is not set, set to default 0.3
+2026-12-01 08:08:39,010 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:39,010 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.output.compress is deprecated. Instead, use mapreduce.output.fileoutputformat.compress
+2026-12-01 08:08:39,011 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Reduce phase detected, estimating # of required reducers.
+2026-12-01 08:08:39,011 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting Parallelism to 1
+2026-12-01 08:08:39,011 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:39,011 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - This job cannot be converted run in-process
+2026-12-01 08:08:39,020 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:39,150 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/pig-0.18.0.jar to DistributedCache through /tmp/temp1742190926/tmp-273576444/pig-0.18.0.jar
+2026-12-01 08:08:39,150 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:39,186 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/automaton-1.11-8.jar to DistributedCache through /tmp/temp1742190926/tmp-896185699/automaton-1.11-8.jar
+2026-12-01 08:08:39,187 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:39,223 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/antlr-runtime-3.4.jar to DistributedCache through /tmp/temp1742190926/tmp-734672263/antlr-runtime-3.4.jar
+2026-12-01 08:08:39,223 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:39,268 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/joda-time-2.14.0.jar to DistributedCache through /tmp/temp1742190926/tmp1319596364/joda-time-2.14.0.jar
+2026-12-01 08:08:39,269 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.submit.replication is deprecated. Instead, use mapreduce.client.submit.file.replication
+2026-12-01 08:08:39,307 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Added jar file:/mnt/d/All%20projects/bs%20case%20study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/pig/lib/RoaringBitmap-shaded-0.7.14.jar to DistributedCache through /tmp/temp1742190926/tmp-265787891/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:39,320 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:39,320 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler - Setting up single store job
+2026-12-01 08:08:39,330 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 1 map-reduce job(s) waiting for submission.
+2026-12-01 08:08:39,330 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:08:39,332 [JobControl] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:39,336 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:39,336 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:39,336 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:39,337 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:39,337 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:39,390 [JobControl] WARN  org.apache.hadoop.mapreduce.JobResourceUploader - No job jar file set.  User classes may not be found. See Job or Job#setJar(String).
+2026-12-01 08:08:39,532 [JobControl] INFO  org.apache.hadoop.mapreduce.lib.input.FileInputFormat - Total input files to process : 1
+2026-12-01 08:08:39,533 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths to process : 1
+2026-12-01 08:08:39,533 [JobControl] INFO  org.apache.pig.backend.hadoop.executionengine.util.MapRedUtil - Total input paths (combined) to process : 1
+2026-12-01 08:08:39,612 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - number of splits:1
+2026-12-01 08:08:39,656 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:39,656 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:39,656 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:39,661 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Submitting tokens for job: job_local533367382_0004
+2026-12-01 08:08:39,662 [JobControl] INFO  org.apache.hadoop.mapreduce.JobSubmitter - Executing with tokens: []
+2026-12-01 08:08:39,698 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks in file:/tmp/hadoop/mapred/staging/mayur533367382/.staging/job_local533367382_0004/job.xml is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:39,698 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent in file:/tmp/hadoop/mapred/staging/mayur533367382/.staging/job_local533367382_0004/job.xml is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:39,701 [JobControl] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator in file:/tmp/hadoop/mapred/staging/mayur533367382/.staging/job_local533367382_0004/job.xml is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,148 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_79ab028a-bb37-46b5-a123-e0a0aa1f72e2/pig-0.18.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/pig-0.18.0.jar
+2026-12-01 08:08:40,159 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-273576444/pig-0.18.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_79ab028a-bb37-46b5-a123-e0a0aa1f72e2/pig-0.18.0.jar
+2026-12-01 08:08:40,159 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_059b6ca6-4451-4491-a9c0-143666843e46/automaton-1.11-8.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/automaton-1.11-8.jar
+2026-12-01 08:08:40,169 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-896185699/automaton-1.11-8.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_059b6ca6-4451-4491-a9c0-143666843e46/automaton-1.11-8.jar
+2026-12-01 08:08:40,169 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_e3244b22-053c-4a1b-b8ce-b17e5187fc1f/antlr-runtime-3.4.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/antlr-runtime-3.4.jar
+2026-12-01 08:08:40,181 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-734672263/antlr-runtime-3.4.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_e3244b22-053c-4a1b-b8ce-b17e5187fc1f/antlr-runtime-3.4.jar
+2026-12-01 08:08:40,181 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_a57c24a0-de06-4d8e-8f3a-c156a410d09e/joda-time-2.14.0.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/joda-time-2.14.0.jar
+2026-12-01 08:08:40,192 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp1319596364/joda-time-2.14.0.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_a57c24a0-de06-4d8e-8f3a-c156a410d09e/joda-time-2.14.0.jar
+2026-12-01 08:08:40,192 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_b8a4e2cf-ca80-4697-901e-849867c6b19e/RoaringBitmap-shaded-0.7.14.jar <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:40,203 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - Localized file:/tmp/temp1742190926/tmp-265787891/RoaringBitmap-shaded-0.7.14.jar as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_b8a4e2cf-ca80-4697-901e-849867c6b19e/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:40,381 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_79ab028a-bb37-46b5-a123-e0a0aa1f72e2/pig-0.18.0.jar
+2026-12-01 08:08:40,383 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_059b6ca6-4451-4491-a9c0-143666843e46/automaton-1.11-8.jar
+2026-12-01 08:08:40,385 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_e3244b22-053c-4a1b-b8ce-b17e5187fc1f/antlr-runtime-3.4.jar
+2026-12-01 08:08:40,387 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_a57c24a0-de06-4d8e-8f3a-c156a410d09e/joda-time-2.14.0.jar
+2026-12-01 08:08:40,390 [JobControl] INFO  org.apache.hadoop.mapred.LocalDistributedCacheManager - file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local533367382_0004_b8a4e2cf-ca80-4697-901e-849867c6b19e/RoaringBitmap-shaded-0.7.14.jar
+2026-12-01 08:08:40,390 [JobControl] INFO  org.apache.hadoop.mapreduce.Job - The url to track the job: http://localhost:8080/
+2026-12-01 08:08:40,390 [Thread-462] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter set in config null
+2026-12-01 08:08:40,390 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - HadoopJobId: job_local533367382_0004
+2026-12-01 08:08:40,391 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Processing aliases ranked
+2026-12-01 08:08:40,391 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - detailed locations: M: ranked[5,9] C:  R: 
+2026-12-01 08:08:40,429 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:40,430 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,431 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:40,431 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.job.reduce.markreset.buffer.percent is deprecated. Instead, use mapreduce.reduce.markreset.buffer.percent
+2026-12-01 08:08:40,431 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,431 [Thread-462] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:40,432 [Thread-462] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:40,432 [Thread-462] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:40,432 [Thread-462] INFO  org.apache.hadoop.mapred.LocalJobRunner - OutputCommitter is org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigOutputCommitter
+2026-12-01 08:08:40,433 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,434 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,518 [Thread-462] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for map tasks
+2026-12-01 08:08:40,518 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local533367382_0004_m_000000_0
+2026-12-01 08:08:40,529 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:40,529 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,530 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,530 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:40,531 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:40,531 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:40,531 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:40,533 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Processing split: Number of splits :1
+Total Length = 244
+Input split[0]:
+   Length = 244
+   ClassName: org.apache.hadoop.mapreduce.lib.input.FileSplit
+   Locations:
+
+-----------------------
+
+2026-12-01 08:08:40,540 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:40,544 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigRecordReader - Current split being processed file:/tmp/temp1742190926/tmp-195525237/part-r-00000:0+244
+2026-12-01 08:08:40,547 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:08:40,547 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:08:40,547 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - soft limit at 53687092
+2026-12-01 08:08:40,547 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:08:40,547 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212; length = 4194304
+2026-12-01 08:08:40,548 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:08:40,550 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:40,550 [LocalJobRunner Map Task Executor #0] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:40,551 [LocalJobRunner Map Task Executor #0] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigGenericMapReduce$Map - Aliases being processed per job phase (AliasName[line,offset]): M: ranked[5,9] C:  R: 
+2026-12-01 08:08:40,551 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - 
+2026-12-01 08:08:40,552 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Starting flush of map output
+2026-12-01 08:08:40,552 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Spilling map output
+2026-12-01 08:08:40,552 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - bufstart = 0; bufend = 284; bufvoid = 67108864
+2026-12-01 08:08:40,552 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - kvstart = 16777212(67108848); kvend = 16777176(67108704); length = 37/4194304
+2026-12-01 08:08:40,673 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.MapTask - Finished spill 0
+2026-12-01 08:08:40,781 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local533367382_0004_m_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:40,811 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - map
+2026-12-01 08:08:40,811 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local533367382_0004_m_000000_0' done.
+2026-12-01 08:08:40,811 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local533367382_0004_m_000000_0: Counters: 17
+	File System Counters
+		FILE: Number of bytes read=233796617
+		FILE: Number of bytes written=53285901
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=10
+		Map output records=10
+		Map output bytes=284
+		Map output materialized bytes=310
+		Input split bytes=378
+		Combine input records=0
+		Spilled Records=10
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	File Input Format Counters 
+		Bytes Read=0
+2026-12-01 08:08:40,812 [LocalJobRunner Map Task Executor #0] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local533367382_0004_m_000000_0
+2026-12-01 08:08:40,812 [Thread-462] INFO  org.apache.hadoop.mapred.LocalJobRunner - map task executor complete.
+2026-12-01 08:08:40,813 [Thread-462] INFO  org.apache.hadoop.mapred.LocalJobRunner - Waiting for reduce tasks
+2026-12-01 08:08:40,813 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Starting task: attempt_local533367382_0004_r_000000_0
+2026-12-01 08:08:40,823 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:08:40,823 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,824 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,824 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:40,825 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:40,825 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:40,825 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,826 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:40,826 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Task -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:08:40,827 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.ReduceTask - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@6a9f4b6c
+2026-12-01 08:08:40,827 [pool-13-thread-1] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:40,828 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - MergerManager: memoryLimit=1835008000, maxSingleShuffleLimit=458752000, mergeThreshold=1211105280, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:08:40,829 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - attempt_local533367382_0004_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:08:40,866 [localfetcher#4] INFO  org.apache.hadoop.mapreduce.task.reduce.LocalFetcher - localfetcher#4 about to shuffle output of map attempt_local533367382_0004_m_000000_0 decomp: 306 len: 310 to MEMORY
+2026-12-01 08:08:40,883 [localfetcher#4] INFO  org.apache.hadoop.mapreduce.task.reduce.InMemoryMapOutput - Read 306 bytes from map-output for attempt_local533367382_0004_m_000000_0
+2026-12-01 08:08:40,884 [localfetcher#4] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - closeInMemoryFile -> map-output of size: 306, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->306
+2026-12-01 08:08:40,885 [EventFetcher for fetching Map Completion Events] INFO  org.apache.hadoop.mapreduce.task.reduce.EventFetcher - EventFetcher is interrupted.. Returning
+2026-12-01 08:08:40,885 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:40,886 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - finalMerge called with 1 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:08:40,894 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 87% complete
+2026-12-01 08:08:40,894 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local533367382_0004]
+2026-12-01 08:08:40,951 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:40,952 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 284 bytes
+2026-12-01 08:08:40,986 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merged 1 segments, 306 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:08:41,013 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 1 files, 310 bytes from disk
+2026-12-01 08:08:41,013 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.task.reduce.MergeManagerImpl - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:08:41,013 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Merger - Merging 1 sorted segments
+2026-12-01 08:08:41,030 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Merger - Down to the last merge-pass, with 1 segments left of total size: 284 bytes
+2026-12-01 08:08:41,030 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:41,031 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,031 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,032 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.PathOutputCommitterFactory - No output committer factory defined, defaulting to FileOutputCommitterFactory
+2026-12-01 08:08:41,032 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - File Output Committer Algorithm version is 2
+2026-12-01 08:08:41,032 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:08:41,160 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:41,160 [pool-13-thread-1] INFO  org.apache.pig.impl.util.SpillableMemoryManager - Selected heap (G1 Old Gen) of size 2621440000 to monitor. collectionUsageThreshold = 2254438400, usageThreshold = 2254438400
+2026-12-01 08:08:41,161 [pool-13-thread-1] WARN  org.apache.pig.data.SchemaTupleBackend - SchemaTupleBackend has already been initialized
+2026-12-01 08:08:41,162 [pool-13-thread-1] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.PigMapReduce$Reduce - Aliases being processed per job phase (AliasName[line,offset]): M: ranked[5,9] C:  R: 
+2026-12-01 08:08:41,175 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Task - Task:attempt_local533367382_0004_r_000000_0 is done. And is in the process of committing
+2026-12-01 08:08:41,176 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,176 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,176 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:41,193 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - 1 / 1 copied.
+2026-12-01 08:08:41,193 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Task - Task attempt_local533367382_0004_r_000000_0 is allowed to commit now
+2026-12-01 08:08:41,194 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,194 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,195 [pool-13-thread-1] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:08:41,299 [pool-13-thread-1] INFO  org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter - Saved output of task 'attempt_local533367382_0004_r_000000_0' to file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/pig/04_category_views
+2026-12-01 08:08:41,299 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce > reduce
+2026-12-01 08:08:41,299 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Task - Task 'attempt_local533367382_0004_r_000000_0' done.
+2026-12-01 08:08:41,300 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.Task - Final Counters for attempt_local533367382_0004_r_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=233797269
+		FILE: Number of bytes written=53286456
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=10
+		Reduce shuffle bytes=310
+		Reduce input records=10
+		Reduce output records=10
+		Spilled Records=10
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=440401920
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=0
+2026-12-01 08:08:41,300 [pool-13-thread-1] INFO  org.apache.hadoop.mapred.LocalJobRunner - Finishing task: attempt_local533367382_0004_r_000000_0
+2026-12-01 08:08:41,300 [Thread-462] INFO  org.apache.hadoop.mapred.LocalJobRunner - reduce task executor complete.
+2026-12-01 08:08:41,347 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,348 [Thread-462] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.textoutputformat.separator is deprecated. Instead, use mapreduce.output.textoutputformat.separator
+2026-12-01 08:08:41,394 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Running jobs are [job_local533367382_0004]
+2026-12-01 08:08:45,401 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,403 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,404 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:08:45,404 [main] INFO  org.apache.hadoop.conf.Configuration.deprecation - mapred.reduce.tasks is deprecated. Instead, use mapreduce.job.reduces
+2026-12-01 08:08:45,405 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,407 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - 100% complete
+2026-12-01 08:08:45,414 [main] INFO  org.apache.pig.tools.pigstats.mapreduce.SimplePigStats - Script Statistics: 
+
+HadoopVersion	PigVersion	UserId	StartedAt	FinishedAt	Features
+3.5.0	0.18.0	mayur	2026-12-01 08:08:07	2026-12-01 08:08:45	GROUP_BY,ORDER_BY,LIMIT
+
+Success!
+
+Job Stats (time in seconds):
+JobId	Maps	Reduces	MaxMapTime	MinMapTime	AvgMapTime	MedianMapTime	MaxReduceTime	MinReduceTime	AvgReduceTime	MedianReducetime	Alias	Feature	Outputs
+job_local394993690_0002	1	1	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	ranked	SAMPLER	
+job_local533367382_0004	1	1	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	ranked		/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/pig/04_category_views,
+job_local748831538_0001	7	1	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	g,result,videos	GROUP_BY,MULTI_QUERY,COMBINER	/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/pig/04_category_views_stage1,
+job_local980905684_0003	1	1	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	ranked	ORDER_BY,COMBINER	
+
+Input(s):
+Successfully read 5070721 records from: "/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv"
+
+Output(s):
+Successfully stored 19 records (449 bytes) in: "/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/pig/04_category_views_stage1"
+Successfully stored 10 records in: "/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/pig/04_category_views"
+
+Counters:
+Total records written : 29
+Total bytes written : 449
+Spillable Memory Manager spill count : 0
+Total bags proactively spilled: 0
+Total records proactively spilled: 0
+
+Job DAG:
+job_local748831538_0001	->	job_local394993690_0002,
+job_local394993690_0002	->	job_local980905684_0003,
+job_local980905684_0003	->	job_local533367382_0004,
+job_local533367382_0004
+
+
+2026-12-01 08:08:45,415 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,417 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,418 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,426 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,428 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,429 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,432 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,433 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,434 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,437 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,439 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,440 [main] WARN  org.apache.hadoop.metrics2.impl.MetricsSystemImpl - JobTracker metrics system already initialized!
+2026-12-01 08:08:45,441 [main] INFO  org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher - Success!
+2026-12-01 08:08:45,488 [main] INFO  org.apache.pig.Main - Pig script completed in 41 seconds and 83 milliseconds (41083 ms)

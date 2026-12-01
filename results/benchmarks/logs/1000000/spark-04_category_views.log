@@ -1,0 +1,67 @@
+$ spark-submit --master 'local[8]' --driver-memory 4g --driver-java-options -Djava.io.tmpdir=/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp --conf spark.sql.shuffle.partitions=32 --conf spark.local.dir=/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/spark spark/analysis.py data/processed/subsets/1000000.tsv results/benchmarks/outputs/1000000/spark --job 04_category_views
+your 131072x1 screen size is bogus. expect trouble
+26/12/01 08:07:09 INFO SparkContext: Running Spark version 3.5.3
+26/12/01 08:07:09 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/01 08:07:09 INFO SparkContext: Java version 17.0.21.1
+26/12/01 08:07:09 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 08:07:10 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+26/12/01 08:07:10 INFO ResourceUtils: ==============================================================
+26/12/01 08:07:10 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/01 08:07:10 INFO ResourceUtils: ==============================================================
+26/12/01 08:07:10 INFO SparkContext: Submitted application: YouTubeBigDataAnalysis
+26/12/01 08:07:10 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/01 08:07:10 INFO ResourceProfile: Limiting resource is cpu
+26/12/01 08:07:10 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/01 08:07:10 INFO SecurityManager: Changing view acls to: mayur
+26/12/01 08:07:10 INFO SecurityManager: Changing modify acls to: mayur
+26/12/01 08:07:10 INFO SecurityManager: Changing view acls groups to: 
+26/12/01 08:07:10 INFO SecurityManager: Changing modify acls groups to: 
+26/12/01 08:07:10 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: mayur; groups with view permissions: EMPTY; users with modify permissions: mayur; groups with modify permissions: EMPTY
+26/12/01 08:07:10 INFO Utils: Successfully started service 'sparkDriver' on port 45045.
+26/12/01 08:07:10 INFO SparkEnv: Registering MapOutputTracker
+26/12/01 08:07:10 INFO SparkEnv: Registering BlockManagerMaster
+26/12/01 08:07:10 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/01 08:07:10 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/01 08:07:10 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/01 08:07:10 INFO DiskBlockManager: Created local directory at /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/tmp/spark/blockmgr-53ba1ef2-92ac-47c5-ba43-1d9b731c1169
+26/12/01 08:07:10 INFO MemoryStore: MemoryStore started with capacity 2.2 GiB
+26/12/01 08:07:10 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/01 08:07:11 INFO JettyUtils: Start Jetty 127.0.0.1:4040 for SparkUI
+26/12/01 08:07:11 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/01 08:07:11 INFO Executor: Starting executor ID driver on host localhost
+26/12/01 08:07:11 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/01 08:07:11 INFO Executor: Java version 17.0.21.1
+26/12/01 08:07:11 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/01 08:07:11 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@41130198 for default.
+26/12/01 08:07:11 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45793.
+26/12/01 08:07:11 INFO NettyBlockTransferService: Server created on localhost:45793
+26/12/01 08:07:11 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/01 08:07:11 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 45793, None)
+26/12/01 08:07:11 INFO BlockManagerMasterEndpoint: Registering block manager localhost:45793 with 2.2 GiB RAM, BlockManagerId(driver, localhost, 45793, None)
+26/12/01 08:07:11 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 45793, None)
+26/12/01 08:07:11 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 45793, None)
+TIMING	session_start	2.136
+TIMING	04_category_views	5.257
+04_category_views sample rows:
+Music	24719601778
+Entertainment	9604418185
+People & Blogs	4550656278
+Film & Animation	4344088514
+Gaming	3744709244
+Howto & Style	3066236235
+Comedy	2672840205
+Sports	2576016784
+Autos & Vehicles	1919195244
+Education	1508191033
+TIMING	04_category_views_stage1	1.410
+04_category_views_stage1 sample rows:
+Autos & Vehicles	1919195244
+Comedy	2672840205
+Education	1508191033
+Entertainment	9604418185
+Film & Animation	4344088514
+Gaming	3744709244
+Howto & Style	3066236235
+Movies	17645
+Music	24719601778
+News & Politics	615495950

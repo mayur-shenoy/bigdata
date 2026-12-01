@@ -1,0 +1,4 @@
+test_all_jobs (__main__.TestJobs.test_all_jobs) ... /mnt/data/youtube_big_data/tests/test_mapreduce.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp73x9meiq/clean.tsv' mode='r' encoding='utf-8'>
+  rows=[(v,int(w),int(l),int(dis),c,int(y)) for v,w,l,dis,_,c,y in csv.reader(clean.open(),delimiter='\t')]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok

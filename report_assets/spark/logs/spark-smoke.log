@@ -1,0 +1,134 @@
+your 131072x1 screen size is bogus. expect trouble
+26/12/01 07:51:37 INFO SparkContext: Running Spark version 3.5.3
+26/12/01 07:51:37 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/01 07:51:37 INFO SparkContext: Java version 17.0.21.1
+26/12/01 07:51:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 07:51:37 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+26/12/01 07:51:37 INFO ResourceUtils: ==============================================================
+26/12/01 07:51:37 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/01 07:51:37 INFO ResourceUtils: ==============================================================
+26/12/01 07:51:37 INFO SparkContext: Submitted application: YouTubeBigDataAnalysis
+26/12/01 07:51:37 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/01 07:51:37 INFO ResourceProfile: Limiting resource is cpu
+26/12/01 07:51:37 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/01 07:51:37 INFO SecurityManager: Changing view acls to: mayur
+26/12/01 07:51:37 INFO SecurityManager: Changing modify acls to: mayur
+26/12/01 07:51:37 INFO SecurityManager: Changing view acls groups to: 
+26/12/01 07:51:37 INFO SecurityManager: Changing modify acls groups to: 
+26/12/01 07:51:37 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: mayur; groups with view permissions: EMPTY; users with modify permissions: mayur; groups with modify permissions: EMPTY
+26/12/01 07:51:38 INFO Utils: Successfully started service 'sparkDriver' on port 42221.
+26/12/01 07:51:38 INFO SparkEnv: Registering MapOutputTracker
+26/12/01 07:51:38 INFO SparkEnv: Registering BlockManagerMaster
+26/12/01 07:51:38 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/01 07:51:38 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/01 07:51:38 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/01 07:51:38 INFO DiskBlockManager: Created local directory at /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/tmp/spark-smoke/blockmgr-58d2ebc3-6086-41f0-aead-280a42c94bb0
+26/12/01 07:51:38 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/01 07:51:38 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/01 07:51:38 INFO JettyUtils: Start Jetty 127.0.0.1:4040 for SparkUI
+26/12/01 07:51:38 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/01 07:51:38 INFO Executor: Starting executor ID driver on host localhost
+26/12/01 07:51:38 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/01 07:51:38 INFO Executor: Java version 17.0.21.1
+26/12/01 07:51:38 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/01 07:51:38 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2c01ad53 for default.
+26/12/01 07:51:38 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42373.
+26/12/01 07:51:38 INFO NettyBlockTransferService: Server created on localhost:42373
+26/12/01 07:51:38 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/01 07:51:38 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 42373, None)
+26/12/01 07:51:38 INFO BlockManagerMasterEndpoint: Registering block manager localhost:42373 with 434.4 MiB RAM, BlockManagerId(driver, localhost, 42373, None)
+26/12/01 07:51:38 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 42373, None)
+26/12/01 07:51:38 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 42373, None)
+TIMING	session_start	2.423
+Accepted videos: 120; input partitions: 1
+TIMING	load_and_cache	2.926
+TIMING	01_top_viewed	0.946
+01_top_viewed sample rows:
+demo_005	27402
+demo_113	27102
+demo_059	24852
+demo_089	24486
+demo_041	23316
+demo_023	23178
+demo_070	22490
+demo_094	22110
+demo_119	21786
+demo_095	21396
+TIMING	02_top_liked	0.675
+02_top_liked sample rows:
+demo_094	2432
+demo_023	2317
+demo_065	2129
+demo_041	1865
+demo_077	1831
+demo_081	1807
+demo_063	1565
+demo_099	1562
+demo_119	1525
+demo_083	1487
+TIMING	03_top_disliked	0.630
+03_top_disliked sample rows:
+demo_094	202
+demo_023	193
+demo_065	177
+demo_041	155
+demo_077	152
+demo_081	150
+demo_063	130
+demo_099	130
+demo_119	127
+demo_083	123
+TIMING	04_category_views	1.635
+04_category_views sample rows:
+Technology	349860
+Sports	207635
+Education	200348
+Gaming	155016
+Entertainment	90870
+Music	57209
+TIMING	04_category_views_stage1	1.103
+04_category_views_stage1 sample rows:
+Education	200348
+Entertainment	90870
+Gaming	155016
+Music	57209
+Sports	207635
+Technology	349860
+TIMING	05_yearly_categories	2.425
+05_yearly_categories sample rows:
+2015	Sports	106700
+2016	Technology	178392
+2017	Sports	100935
+2018	Technology	171468
+TIMING	06_category_count	1.049
+06_category_count sample rows:
+Education	20
+Entertainment	20
+Gaming	20
+Music	20
+Sports	20
+Technology	20
+TIMING	07_average_views	1.060
+07_average_views sample rows:
+Education	10017.4
+Entertainment	4543.5
+Gaming	7750.8
+Music	2860.45
+Sports	10381.75
+Technology	17493.0
+TIMING	08_engagement	1.053
+08_engagement sample rows:
+Education	0.07502944875915907
+Entertainment	0.07151975349400243
+Gaming	0.06933477834546112
+Music	0.07734796972504326
+Sports	0.061136128302068535
+Technology	0.062324929971988796
+TIMING	09_yearly_uploads	1.261
+09_yearly_uploads sample rows:
+2015	30
+2016	30
+2017	30
+2018	30
+RDD category totals: [('Technology', 349860), ('Sports', 207635), ('Education', 200348), ('Gaming', 155016), ('Entertainment', 90870), ('Music', 57209)]
+TIMING	rdd_category_totals	2.984

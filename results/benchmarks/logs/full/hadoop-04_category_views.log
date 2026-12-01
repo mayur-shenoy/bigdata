@@ -1,0 +1,1377 @@
+$ bash hadoop/run_hadoop.sh data/processed/youtube.tsv results/benchmarks/outputs/full/hadoop local 04_category_views
+Hadoop 04_category_views stage 1
+WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.
+2026-12-01 08:07:30,144 WARN  [main] impl.MetricsSystemImpl (MetricsSystemImpl.java:init(151)) - JobTracker metrics system already initialized!
+2026-12-01 08:07:30,586 INFO  [main] mapred.FileInputFormat (FileInputFormat.java:listStatus(267)) - Total input files to process : 1
+2026-12-01 08:07:30,627 INFO  [main] mapreduce.JobSubmitter (JobSubmitter.java:submitJobInternal(203)) - number of splits:7
+2026-12-01 08:07:30,826 INFO  [main] mapreduce.JobSubmitter (JobSubmitter.java:printTokens(299)) - Submitting tokens for job: job_local310739971_0001
+2026-12-01 08:07:30,840 INFO  [main] mapreduce.JobSubmitter (JobSubmitter.java:printTokens(300)) - Executing with tokens: []
+2026-12-01 08:07:31,461 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:symlink(198)) - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local310739971_0001_753c4420-e861-4a93-97ee-b92aa69d7bdd/mapper.py <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/mapper.py
+2026-12-01 08:07:31,473 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:setup(162)) - Localized file:/tmp/youtube-lab-1000-a6c04e03e4a4/hadoop/04_category_views/mapper.py as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local310739971_0001_753c4420-e861-4a93-97ee-b92aa69d7bdd/mapper.py
+2026-12-01 08:07:31,574 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:symlink(198)) - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local310739971_0001_2e7586ac-7e6e-47cf-82a4-487bcf62e3eb/combiner.py <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/combiner.py
+2026-12-01 08:07:31,585 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:setup(162)) - Localized file:/tmp/youtube-lab-1000-a6c04e03e4a4/hadoop/04_category_views/combiner.py as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local310739971_0001_2e7586ac-7e6e-47cf-82a4-487bcf62e3eb/combiner.py
+2026-12-01 08:07:31,586 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:symlink(198)) - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local310739971_0001_a127a03c-9193-4aca-8229-b0685d37cf2d/reducer.py <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/reducer.py
+2026-12-01 08:07:31,597 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:setup(162)) - Localized file:/tmp/youtube-lab-1000-a6c04e03e4a4/hadoop/04_category_views/reducer.py as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local310739971_0001_a127a03c-9193-4aca-8229-b0685d37cf2d/reducer.py
+2026-12-01 08:07:31,769 INFO  [main] mapreduce.Job (Job.java:submit(1681)) - The url to track the job: http://localhost:8080/
+2026-12-01 08:07:31,773 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:createOutputCommitter(502)) - OutputCommitter set in config null
+2026-12-01 08:07:31,773 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1726)) - Running job: job_local310739971_0001
+2026-12-01 08:07:31,776 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:createOutputCommitter(520)) - OutputCommitter is org.apache.hadoop.mapred.FileOutputCommitter
+2026-12-01 08:07:31,782 INFO  [Thread-4] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:31,784 INFO  [Thread-4] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:31,929 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(479)) - Waiting for map tasks
+2026-12-01 08:07:31,938 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000001_0
+2026-12-01 08:07:31,938 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000002_0
+2026-12-01 08:07:31,938 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000000_0
+2026-12-01 08:07:32,025 INFO  [LocalJobRunner Map Task Executor #1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:32,026 INFO  [LocalJobRunner Map Task Executor #0] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:32,025 INFO  [LocalJobRunner Map Task Executor #2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:32,026 INFO  [LocalJobRunner Map Task Executor #0] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:32,026 INFO  [LocalJobRunner Map Task Executor #1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:32,026 INFO  [LocalJobRunner Map Task Executor #2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:32,077 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:32,077 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:32,077 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:32,110 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:67108864+33554432
+2026-12-01 08:07:32,110 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:33554432+33554432
+2026-12-01 08:07:32,110 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:0+33554432
+2026-12-01 08:07:32,157 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:32,157 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:32,157 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:32,263 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:32,263 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:32,263 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:32,263 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:32,264 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:32,264 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:32,264 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:32,265 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:32,265 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:32,265 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:32,276 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:32,276 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:32,300 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:32,301 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:32,304 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:32,305 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:32,306 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:32,307 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:32,307 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:32,307 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:32,308 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:32,308 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:32,308 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:32,309 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:32,309 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:32,309 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:32,311 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:32,311 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:32,311 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:32,312 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:32,312 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:32,312 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:32,312 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:32,312 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:32,313 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:32,313 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:32,314 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:32,315 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:32,341 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:32,341 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:32,342 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:32,342 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:32,342 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:32,343 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:32,363 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,363 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,363 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,363 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:32,364 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,366 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,367 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,368 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:32,369 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:32,369 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:32,370 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:32,371 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:32,371 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:32,373 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:32,374 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:32,374 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:32,375 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:32,375 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,375 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,376 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:32,377 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:32,392 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,392 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,393 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,398 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,400 INFO  [Thread-28] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3756/1
+2026-12-01 08:07:32,400 INFO  [Thread-27] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3875/1
+2026-12-01 08:07:32,451 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8014/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,452 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8290/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,489 INFO  [Thread-32] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3175/1
+2026-12-01 08:07:32,526 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8323/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,789 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1747)) - Job job_local310739971_0001 running in uber mode : false
+2026-12-01 08:07:32,792 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 0% reduce 0%
+2026-12-01 08:07:32,809 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98278/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,812 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98467/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:32,861 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98361/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:33,131 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/196670/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:33,132 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/196564/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:33,167 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/196851/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:33,444 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/298532/0 in:300000=300000/1 [rec/s] out:298532=298532/1 [rec/s]
+2026-12-01 08:07:33,446 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/298703/0 in:300000=300000/1 [rec/s] out:298703=298703/1 [rec/s]
+2026-12-01 08:07:33,478 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/298594/0 in:300000=300000/1 [rec/s] out:298594=298594/1 [rec/s]
+2026-12-01 08:07:33,736 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/397384/0 in:400000=400000/1 [rec/s] out:397384=397384/1 [rec/s]
+2026-12-01 08:07:33,736 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/397132/0 in:400000=400000/1 [rec/s] out:397132=397132/1 [rec/s]
+2026-12-01 08:07:33,772 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/396893/0 in:400000=400000/1 [rec/s] out:396893=396893/1 [rec/s]
+2026-12-01 08:07:34,049 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=500000/499011/0 in:500000=500000/1 [rec/s] out:499011=499011/1 [rec/s]
+2026-12-01 08:07:34,058 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=500000/498082/0 in:500000=500000/1 [rec/s] out:498082=498082/1 [rec/s]
+2026-12-01 08:07:34,065 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=500000/498608/0 in:500000=500000/1 [rec/s] out:498608=498608/1 [rec/s]
+2026-12-01 08:07:34,310 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=600000/597478/0 in:600000=600000/1 [rec/s] out:597478=597478/1 [rec/s]
+2026-12-01 08:07:34,315 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=600000/597519/0 in:600000=600000/1 [rec/s] out:597519=597519/1 [rec/s]
+2026-12-01 08:07:34,329 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=600000/597472/0 in:600000=600000/1 [rec/s] out:597472=597472/1 [rec/s]
+2026-12-01 08:07:34,562 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=700000/698323/0 in:350000=700000/2 [rec/s] out:349161=698323/2 [rec/s]
+2026-12-01 08:07:34,572 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=700000/698169/0 in:350000=700000/2 [rec/s] out:349084=698169/2 [rec/s]
+2026-12-01 08:07:34,582 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=700000/698121/0 in:350000=700000/2 [rec/s] out:349129=698259/2 [rec/s]
+2026-12-01 08:07:34,819 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=800000/797566/0 in:400000=800000/2 [rec/s] out:398783=797566/2 [rec/s]
+2026-12-01 08:07:34,832 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=800000/797415/0 in:400000=800000/2 [rec/s] out:398707=797415/2 [rec/s]
+2026-12-01 08:07:34,842 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=800000/797640/0 in:400000=800000/2 [rec/s] out:398820=797640/2 [rec/s]
+2026-12-01 08:07:34,863 INFO  [Thread-29] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:34,863 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:34,876 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:34,878 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:34,878 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:34,879 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 13708170; bufvoid = 67108864
+2026-12-01 08:07:34,881 INFO  [Thread-30] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:34,882 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 13521316(54085264); length = 3255897/4194304
+2026-12-01 08:07:34,882 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:34,883 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:34,883 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:34,883 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:34,884 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 13708632; bufvoid = 67108864
+2026-12-01 08:07:34,884 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 13521632(54086528); length = 3255581/4194304
+2026-12-01 08:07:34,891 INFO  [Thread-33] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:34,892 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:34,893 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:34,893 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:34,893 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:34,893 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 13706217; bufvoid = 67108864
+2026-12-01 08:07:34,894 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 13521276(54085104); length = 3255937/4194304
+2026-12-01 08:07:35,162 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:35,162 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:35,163 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:35,165 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:35,166 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:35,166 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:35,166 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:35,166 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:35,167 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:35,166 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:35,167 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:35,167 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:35,168 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:35,168 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:35,168 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:35,168 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:35,169 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:35,169 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:35,169 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:35,169 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:35,170 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:35,170 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:35,170 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:35,170 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:35,170 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:35,171 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:35,171 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:35,172 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:35,171 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:35,172 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:35,172 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:35,173 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:35,173 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:35,173 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:35,173 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:35,174 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:35,173 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:35,174 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:35,174 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:35,175 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:35,175 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:35,176 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:35,190 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,190 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,190 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,191 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,190 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,191 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,192 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,192 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,192 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,197 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,197 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,197 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,236 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,237 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,239 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,327 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,331 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,351 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,419 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,422 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,451 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,516 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,517 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,559 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,611 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,612 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,659 INFO  [Thread-38] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=441738/1
+2026-12-01 08:07:35,661 INFO  [Thread-42] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:35,662 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:35,664 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,664 INFO  [Thread-39] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=442298/1
+2026-12-01 08:07:35,667 INFO  [Thread-41] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:35,668 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:35,683 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:35,683 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:35,684 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:35,684 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:35,684 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:35,685 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:35,685 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:35,686 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:35,686 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:35,686 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:35,686 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:35,687 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:35,687 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:35,687 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:35,687 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:35,688 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:35,688 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:35,688 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:35,689 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:35,689 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:35,689 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:35,689 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:35,690 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:35,690 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:35,692 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:35,692 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:35,692 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:35,693 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:35,693 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:35,693 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:35,702 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,703 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,703 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,703 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,703 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,704 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,704 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,705 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,722 INFO  [Thread-37] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=442156/1
+2026-12-01 08:07:35,725 INFO  [Thread-40] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:35,726 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:35,744 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:35,745 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:35,746 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:35,746 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:35,746 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:35,746 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:35,747 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,747 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:35,747 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,747 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:35,748 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:35,748 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:35,748 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:35,749 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:35,749 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:35,749 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:35,750 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:35,760 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,761 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,761 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,761 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,817 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,832 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,838 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,934 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,935 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:35,951 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,044 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,069 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,090 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,120 INFO  [Thread-45] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=372237/1
+2026-12-01 08:07:36,122 INFO  [Thread-46] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:36,123 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:36,124 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:36,192 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000001_0 is done. And is in the process of committing
+2026-12-01 08:07:36,193 INFO  [Thread-47] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=371687/1
+2026-12-01 08:07:36,195 INFO  [Thread-48] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:36,195 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,196 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:36,197 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:36,211 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=372237/1
+2026-12-01 08:07:36,212 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000001_0' done.
+2026-12-01 08:07:36,244 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000001_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=100825634
+		FILE: Number of bytes written=890565
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813975
+		Map output records=813975
+		Map output bytes=13708170
+		Map output materialized bytes=462
+		Input split bytes=167
+		Combine input records=813975
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=24
+		Total committed heap usage (bytes)=408944640
+	File Input Format Counters 
+		Bytes Read=76263424
+2026-12-01 08:07:36,244 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000001_0
+2026-12-01 08:07:36,245 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000003_0
+2026-12-01 08:07:36,246 INFO  [LocalJobRunner Map Task Executor #1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:36,246 INFO  [LocalJobRunner Map Task Executor #1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:36,247 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:36,248 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000002_0 is done. And is in the process of committing
+2026-12-01 08:07:36,249 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:100663296+33554432
+2026-12-01 08:07:36,254 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:36,265 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=371687/1
+2026-12-01 08:07:36,265 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000002_0' done.
+2026-12-01 08:07:36,266 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000002_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=100826830
+		FILE: Number of bytes written=890627
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813985
+		Map output records=813985
+		Map output bytes=13706217
+		Map output materialized bytes=459
+		Input split bytes=167
+		Combine input records=813985
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=24
+		Total committed heap usage (bytes)=408944640
+	File Input Format Counters 
+		Bytes Read=76210176
+2026-12-01 08:07:36,266 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000002_0
+2026-12-01 08:07:36,266 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000004_0
+2026-12-01 08:07:36,268 INFO  [LocalJobRunner Map Task Executor #2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:36,268 INFO  [LocalJobRunner Map Task Executor #2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:36,269 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:36,270 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:134217728+33554432
+2026-12-01 08:07:36,270 INFO  [Thread-50] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=371740/1
+2026-12-01 08:07:36,273 INFO  [Thread-51] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:36,274 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:36,274 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:36,276 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:36,327 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:36,327 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:36,328 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:36,328 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:36,328 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:36,329 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:36,345 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:36,347 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:36,347 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:36,347 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:36,348 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:36,348 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:36,348 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:36,349 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:36,349 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:36,349 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:36,349 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:36,350 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:36,350 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:36,355 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:36,355 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:36,355 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:36,355 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:36,356 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:36,356 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:36,359 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,360 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,361 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,365 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,374 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:36,375 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:36,375 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:36,376 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:36,376 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:36,376 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:36,376 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:36,377 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:36,378 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:36,378 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:36,378 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:36,379 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:36,379 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:36,389 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,389 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,389 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,393 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,419 INFO  [Thread-55] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3184/1
+2026-12-01 08:07:36,438 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8279/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,443 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000000_0 is done. And is in the process of committing
+2026-12-01 08:07:36,445 INFO  [Thread-58] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3189/1
+2026-12-01 08:07:36,464 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8310/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,489 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=371740/1
+2026-12-01 08:07:36,490 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000000_0' done.
+2026-12-01 08:07:36,490 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000000_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=101515642
+		FILE: Number of bytes written=890958
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813896
+		Map output records=813896
+		Map output bytes=13708632
+		Map output materialized bytes=460
+		Input split bytes=167
+		Combine input records=813896
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=24
+		Total committed heap usage (bytes)=547356672
+	File Input Format Counters 
+		Bytes Read=77369344
+2026-12-01 08:07:36,491 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000000_0
+2026-12-01 08:07:36,491 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000005_0
+2026-12-01 08:07:36,493 INFO  [LocalJobRunner Map Task Executor #0] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:36,493 INFO  [LocalJobRunner Map Task Executor #0] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:36,494 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:36,495 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:167772160+33554432
+2026-12-01 08:07:36,501 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:36,580 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:36,580 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:36,580 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:36,581 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:36,581 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:36,582 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:36,599 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:36,600 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:36,601 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:36,601 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:36,602 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:36,602 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:36,602 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:36,603 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:36,603 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:36,603 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:36,603 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:36,604 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:36,604 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:36,614 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,614 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,614 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,616 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,679 INFO  [Thread-62] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3177/1
+2026-12-01 08:07:36,687 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98182/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,697 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8267/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,711 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98438/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,802 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 100% reduce 0%
+2026-12-01 08:07:36,970 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98270/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:36,988 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/196585/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:37,019 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/196617/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:37,246 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/196832/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:37,269 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/298418/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:37,303 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/298423/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:37,539 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/298490/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:37,554 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/397179/0 in:400000=400000/1 [rec/s] out:397179=397179/1 [rec/s]
+2026-12-01 08:07:37,584 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/397301/0 in:400000=400000/1 [rec/s] out:397301=397301/1 [rec/s]
+2026-12-01 08:07:37,819 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/397204/0 in:400000=400000/1 [rec/s] out:397204=397204/1 [rec/s]
+2026-12-01 08:07:37,833 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=500000/498049/0 in:500000=500000/1 [rec/s] out:498049=498049/1 [rec/s]
+2026-12-01 08:07:37,868 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=500000/498682/0 in:500000=500000/1 [rec/s] out:498682=498682/1 [rec/s]
+2026-12-01 08:07:38,112 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=500000/498451/0 in:500000=500000/1 [rec/s] out:498451=498451/1 [rec/s]
+2026-12-01 08:07:38,120 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=600000/597334/0 in:600000=600000/1 [rec/s] out:597334=597334/1 [rec/s]
+2026-12-01 08:07:38,163 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=600000/597556/0 in:600000=600000/1 [rec/s] out:597556=597556/1 [rec/s]
+2026-12-01 08:07:38,388 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=600000/597375/0 in:600000=600000/1 [rec/s] out:597375=597375/1 [rec/s]
+2026-12-01 08:07:38,397 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=700000/698627/0 in:350000=700000/2 [rec/s] out:349313=698627/2 [rec/s]
+2026-12-01 08:07:38,434 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=700000/698283/0 in:350000=700000/2 [rec/s] out:349141=698283/2 [rec/s]
+2026-12-01 08:07:38,665 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=700000/698517/0 in:350000=700000/2 [rec/s] out:349258=698517/2 [rec/s]
+2026-12-01 08:07:38,672 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=800000/797417/0 in:400000=800000/2 [rec/s] out:398708=797417/2 [rec/s]
+2026-12-01 08:07:38,712 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=800000/797464/0 in:400000=800000/2 [rec/s] out:398732=797464/2 [rec/s]
+2026-12-01 08:07:38,716 INFO  [Thread-56] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:38,717 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:38,718 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:38,718 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:38,718 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:38,718 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 13708159; bufvoid = 67108864
+2026-12-01 08:07:38,719 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 13521764(54087056); length = 3255449/4194304
+2026-12-01 08:07:38,756 INFO  [Thread-59] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:38,757 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:38,757 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:38,758 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:38,758 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:38,758 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 13707754; bufvoid = 67108864
+2026-12-01 08:07:38,758 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 13521584(54086336); length = 3255629/4194304
+2026-12-01 08:07:38,817 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 43% reduce 0%
+2026-12-01 08:07:38,911 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:38,912 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:38,913 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:38,913 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:38,913 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:38,913 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:38,913 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:38,914 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:38,914 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:38,914 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:38,914 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:38,915 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:38,915 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=800000/797766/0 in:400000=800000/2 [rec/s] out:398883=797766/2 [rec/s]
+2026-12-01 08:07:38,915 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:38,915 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:38,915 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:38,916 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:38,916 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:38,916 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:38,916 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:38,917 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:38,917 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:38,917 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:38,917 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:38,919 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:38,919 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:38,920 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:38,920 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:38,920 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:38,930 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,930 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,930 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,930 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,930 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,931 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,931 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,931 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,954 INFO  [Thread-63] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:38,954 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:38,955 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:38,955 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:38,955 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:38,956 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 13709274; bufvoid = 67108864
+2026-12-01 08:07:38,956 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 13521856(54087424); length = 3255357/4194304
+2026-12-01 08:07:38,973 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:38,974 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,066 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,067 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,091 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:39,092 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:39,093 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:39,093 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:39,093 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:39,093 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:39,094 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:39,094 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:39,094 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:39,094 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:39,095 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:39,095 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:39,095 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:39,096 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:39,106 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,106 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,107 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,107 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,168 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,186 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,197 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,250 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,284 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,291 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,340 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,374 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,388 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,419 INFO  [Thread-66] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=441817/1
+2026-12-01 08:07:39,422 INFO  [Thread-68] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:39,422 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:39,434 INFO  [Thread-67] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=441936/1
+2026-12-01 08:07:39,436 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,437 INFO  [Thread-69] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:39,438 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:39,440 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:39,441 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:39,442 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:39,442 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:39,442 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:39,442 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:39,443 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:39,443 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:39,443 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:39,443 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:39,444 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:39,444 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:39,444 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:39,444 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:39,445 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:39,453 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,453 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,453 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,454 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:39,454 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,455 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:39,455 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:39,455 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:39,456 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:39,456 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:39,456 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:39,456 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:39,457 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:39,457 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:39,457 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:39,458 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:39,458 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:39,458 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:39,458 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:39,468 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,468 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,468 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,468 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,511 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,516 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,533 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,581 INFO  [Thread-71] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=441980/1
+2026-12-01 08:07:39,583 INFO  [Thread-72] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:39,584 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:39,596 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,601 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:39,603 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,603 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:39,605 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:39,606 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:39,606 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:39,606 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:39,606 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:39,607 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:39,607 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:39,607 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:39,607 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:39,608 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:39,608 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:39,608 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:39,609 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:39,618 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,618 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,618 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,619 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,674 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,689 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,696 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,776 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,801 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,805 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,878 INFO  [Thread-75] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=372091/1
+2026-12-01 08:07:39,880 INFO  [Thread-76] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:39,881 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:39,882 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:39,924 INFO  [Thread-77] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=371927/1
+2026-12-01 08:07:39,926 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,926 INFO  [Thread-78] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:39,927 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:39,927 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:39,928 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000004_0 is done. And is in the process of committing
+2026-12-01 08:07:39,946 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=372091/1
+2026-12-01 08:07:39,946 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000004_0' done.
+2026-12-01 08:07:39,947 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000004_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=201503782
+		FILE: Number of bytes written=892147
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813908
+		Map output records=813908
+		Map output bytes=13707754
+		Map output materialized bytes=461
+		Input split bytes=167
+		Combine input records=813908
+		Combine output records=18
+		Spilled Records=18
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=7
+		Total committed heap usage (bytes)=754974720
+	File Input Format Counters 
+		Bytes Read=76501676
+2026-12-01 08:07:39,947 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000004_0
+2026-12-01 08:07:39,947 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local310739971_0001_m_000006_0
+2026-12-01 08:07:39,949 INFO  [LocalJobRunner Map Task Executor #2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:39,949 INFO  [LocalJobRunner Map Task Executor #2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:39,950 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:39,951 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/data/processed/youtube.tsv:201326592+7722706
+2026-12-01 08:07:39,957 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 2
+2026-12-01 08:07:39,962 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:39,965 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:39,966 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:39,966 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:39,966 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:39,968 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:39,978 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000003_0 is done. And is in the process of committing
+2026-12-01 08:07:39,986 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, mapper.py]
+2026-12-01 08:07:39,987 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:39,988 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:39,988 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:39,988 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:39,988 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:39,988 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:39,989 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:39,989 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:39,989 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:39,990 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:39,990 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:39,990 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:39,996 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=371927/1
+2026-12-01 08:07:39,996 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000003_0' done.
+2026-12-01 08:07:39,997 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000003_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=201508562
+		FILE: Number of bytes written=892203
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813863
+		Map output records=813863
+		Map output bytes=13708159
+		Map output materialized bytes=485
+		Input split bytes=167
+		Combine input records=813863
+		Combine output records=19
+		Spilled Records=19
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=9
+		Total committed heap usage (bytes)=754974720
+	File Input Format Counters 
+		Bytes Read=74130092
+2026-12-01 08:07:39,997 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000003_0
+2026-12-01 08:07:39,999 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:39,999 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,000 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,002 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,026 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,053 INFO  [Thread-84] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=3170/1
+2026-12-01 08:07:40,070 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/8225/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,103 INFO  [Thread-80] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=371860/1
+2026-12-01 08:07:40,106 INFO  [Thread-81] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:40,106 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:40,107 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:40,275 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000005_0 is done. And is in the process of committing
+2026-12-01 08:07:40,288 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/98278/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,320 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=371860/1
+2026-12-01 08:07:40,320 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000005_0' done.
+2026-12-01 08:07:40,321 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000005_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=205465298
+		FILE: Number of bytes written=892556
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=813840
+		Map output records=813840
+		Map output bytes=13709274
+		Map output materialized bytes=484
+		Input split bytes=167
+		Combine input records=813840
+		Combine output records=19
+		Spilled Records=19
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=9
+		Total committed heap usage (bytes)=754974720
+	File Input Format Counters 
+		Bytes Read=73297920
+2026-12-01 08:07:40,321 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000005_0
+2026-12-01 08:07:40,496 INFO  [Thread-85] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:40,497 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:40,497 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:40,497 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:40,497 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:40,498 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 3157123; bufvoid = 67108864
+2026-12-01 08:07:40,498 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 16028200(64112800); length = 749013/4194304
+2026-12-01 08:07:40,639 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:40,640 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:40,641 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:40,641 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:40,641 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:40,641 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:40,642 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:40,642 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:40,642 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:40,643 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:40,643 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:40,643 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:40,643 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:40,644 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:40,653 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,653 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,653 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,654 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,706 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,785 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,793 INFO  [Thread-87] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=101131/1
+2026-12-01 08:07:40,795 INFO  [Thread-88] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:40,796 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:40,812 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, combiner.py]
+2026-12-01 08:07:40,813 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-01 08:07:40,814 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:40,814 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-01 08:07:40,814 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:40,815 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:40,815 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:40,815 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:40,815 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:40,816 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:40,816 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:40,816 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:40,816 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:40,817 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:40,817 INFO  [LocalJobRunner Map Task Executor #2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:40,819 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 86% reduce 0%
+2026-12-01 08:07:40,826 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,827 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,827 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,827 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,877 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:40,951 INFO  [Thread-90] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=86123/1
+2026-12-01 08:07:40,953 INFO  [Thread-91] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:40,954 INFO  [LocalJobRunner Map Task Executor #2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:40,955 INFO  [LocalJobRunner Map Task Executor #2] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:41,064 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_m_000006_0 is done. And is in the process of committing
+2026-12-01 08:07:41,102 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=86123/1
+2026-12-01 08:07:41,103 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_m_000006_0' done.
+2026-12-01 08:07:41,103 INFO  [LocalJobRunner Map Task Executor #2] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_m_000006_0: Counters: 18
+	File System Counters
+		FILE: Number of bytes read=209227172
+		FILE: Number of bytes written=893047
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=187254
+		Map output records=187254
+		Map output bytes=3157123
+		Map output materialized bytes=435
+		Input split bytes=167
+		Combine input records=187254
+		Combine output records=17
+		Spilled Records=17
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=2
+		Total committed heap usage (bytes)=754974720
+	File Input Format Counters 
+		Bytes Read=7722706
+2026-12-01 08:07:41,104 INFO  [LocalJobRunner Map Task Executor #2] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local310739971_0001_m_000006_0
+2026-12-01 08:07:41,104 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(487)) - map task executor complete.
+2026-12-01 08:07:41,110 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(479)) - Waiting for reduce tasks
+2026-12-01 08:07:41,110 INFO  [pool-4-thread-2] mapred.LocalJobRunner (LocalJobRunner.java:run(331)) - Starting task: attempt_local310739971_0001_r_000001_0
+2026-12-01 08:07:41,110 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:run(331)) - Starting task: attempt_local310739971_0001_r_000000_0
+2026-12-01 08:07:41,127 INFO  [pool-4-thread-2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:41,127 INFO  [pool-4-thread-1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:41,127 INFO  [pool-4-thread-2] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:41,128 INFO  [pool-4-thread-1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:41,128 INFO  [pool-4-thread-2] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:41,128 INFO  [pool-4-thread-1] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:41,139 INFO  [pool-4-thread-2] mapred.ReduceTask (ReduceTask.java:run(363)) - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@76186f4c
+2026-12-01 08:07:41,139 INFO  [pool-4-thread-1] mapred.ReduceTask (ReduceTask.java:run(363)) - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@4aa6868e
+2026-12-01 08:07:41,143 WARN  [pool-4-thread-2] impl.MetricsSystemImpl (MetricsSystemImpl.java:init(151)) - JobTracker metrics system already initialized!
+2026-12-01 08:07:41,143 WARN  [pool-4-thread-1] impl.MetricsSystemImpl (MetricsSystemImpl.java:init(151)) - JobTracker metrics system already initialized!
+2026-12-01 08:07:41,188 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:<init>(208)) - MergerManager: memoryLimit=1811519872, maxSingleShuffleLimit=452879968, mergeThreshold=1195603200, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:07:41,188 INFO  [pool-4-thread-2] reduce.MergeManagerImpl (MergeManagerImpl.java:<init>(208)) - MergerManager: memoryLimit=1811519872, maxSingleShuffleLimit=452879968, mergeThreshold=1195603200, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:07:41,192 INFO  [EventFetcher for fetching Map Completion Events] reduce.EventFetcher (EventFetcher.java:work(62)) - attempt_local310739971_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:07:41,192 INFO  [EventFetcher for fetching Map Completion Events] reduce.EventFetcher (EventFetcher.java:work(62)) - attempt_local310739971_0001_r_000001_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:07:41,276 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000003_0 decomp: 182 len: 186 to MEMORY
+2026-12-01 08:07:41,276 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000003_0 decomp: 295 len: 299 to MEMORY
+2026-12-01 08:07:41,288 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 182 bytes from map-output for attempt_local310739971_0001_m_000003_0
+2026-12-01 08:07:41,288 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 295 bytes from map-output for attempt_local310739971_0001_m_000003_0
+2026-12-01 08:07:41,294 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 182, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->182
+2026-12-01 08:07:41,294 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 295, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->295
+2026-12-01 08:07:41,314 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000000_0 decomp: 271 len: 275 to MEMORY
+2026-12-01 08:07:41,314 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000000_0 decomp: 181 len: 185 to MEMORY
+2026-12-01 08:07:41,319 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 181 bytes from map-output for attempt_local310739971_0001_m_000000_0
+2026-12-01 08:07:41,319 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 271 bytes from map-output for attempt_local310739971_0001_m_000000_0
+2026-12-01 08:07:41,319 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 181, inMemoryMapOutputs.size() -> 2, commitMemory -> 182, usedMemory ->363
+2026-12-01 08:07:41,320 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 271, inMemoryMapOutputs.size() -> 2, commitMemory -> 295, usedMemory ->566
+2026-12-01 08:07:41,334 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000006_0 decomp: 162 len: 166 to MEMORY
+2026-12-01 08:07:41,335 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000006_0 decomp: 265 len: 269 to MEMORY
+2026-12-01 08:07:41,340 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 162 bytes from map-output for attempt_local310739971_0001_m_000006_0
+2026-12-01 08:07:41,340 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 265 bytes from map-output for attempt_local310739971_0001_m_000006_0
+2026-12-01 08:07:41,341 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 162, inMemoryMapOutputs.size() -> 3, commitMemory -> 363, usedMemory ->525
+2026-12-01 08:07:41,341 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 265, inMemoryMapOutputs.size() -> 3, commitMemory -> 566, usedMemory ->831
+2026-12-01 08:07:41,355 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000005_0 decomp: 293 len: 297 to MEMORY
+2026-12-01 08:07:41,355 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000005_0 decomp: 183 len: 187 to MEMORY
+2026-12-01 08:07:41,360 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 293 bytes from map-output for attempt_local310739971_0001_m_000005_0
+2026-12-01 08:07:41,360 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 183 bytes from map-output for attempt_local310739971_0001_m_000005_0
+2026-12-01 08:07:41,361 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 293, inMemoryMapOutputs.size() -> 4, commitMemory -> 831, usedMemory ->1124
+2026-12-01 08:07:41,362 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 183, inMemoryMapOutputs.size() -> 4, commitMemory -> 525, usedMemory ->708
+2026-12-01 08:07:41,375 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000002_0 decomp: 270 len: 274 to MEMORY
+2026-12-01 08:07:41,375 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000002_0 decomp: 181 len: 185 to MEMORY
+2026-12-01 08:07:41,379 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 181 bytes from map-output for attempt_local310739971_0001_m_000002_0
+2026-12-01 08:07:41,379 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 270 bytes from map-output for attempt_local310739971_0001_m_000002_0
+2026-12-01 08:07:41,380 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 181, inMemoryMapOutputs.size() -> 5, commitMemory -> 708, usedMemory ->889
+2026-12-01 08:07:41,381 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 270, inMemoryMapOutputs.size() -> 5, commitMemory -> 1124, usedMemory ->1394
+2026-12-01 08:07:41,394 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000004_0 decomp: 181 len: 185 to MEMORY
+2026-12-01 08:07:41,394 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000004_0 decomp: 272 len: 276 to MEMORY
+2026-12-01 08:07:41,399 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 272 bytes from map-output for attempt_local310739971_0001_m_000004_0
+2026-12-01 08:07:41,399 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 181 bytes from map-output for attempt_local310739971_0001_m_000004_0
+2026-12-01 08:07:41,400 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 272, inMemoryMapOutputs.size() -> 6, commitMemory -> 1394, usedMemory ->1666
+2026-12-01 08:07:41,400 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 181, inMemoryMapOutputs.size() -> 6, commitMemory -> 889, usedMemory ->1070
+2026-12-01 08:07:41,414 INFO  [localfetcher#2] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#2 about to shuffle output of map attempt_local310739971_0001_m_000001_0 decomp: 272 len: 276 to MEMORY
+2026-12-01 08:07:41,415 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local310739971_0001_m_000001_0 decomp: 182 len: 186 to MEMORY
+2026-12-01 08:07:41,419 INFO  [localfetcher#2] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 272 bytes from map-output for attempt_local310739971_0001_m_000001_0
+2026-12-01 08:07:41,419 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 182 bytes from map-output for attempt_local310739971_0001_m_000001_0
+2026-12-01 08:07:41,419 INFO  [localfetcher#2] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 272, inMemoryMapOutputs.size() -> 7, commitMemory -> 1666, usedMemory ->1938
+2026-12-01 08:07:41,420 INFO  [EventFetcher for fetching Map Completion Events] reduce.EventFetcher (EventFetcher.java:work(77)) - EventFetcher is interrupted.. Returning
+2026-12-01 08:07:41,420 INFO  [pool-4-thread-2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 7 / 7 copied.
+2026-12-01 08:07:41,420 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 182, inMemoryMapOutputs.size() -> 7, commitMemory -> 1070, usedMemory ->1252
+2026-12-01 08:07:41,421 INFO  [pool-4-thread-2] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(699)) - finalMerge called with 7 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:07:41,421 INFO  [EventFetcher for fetching Map Completion Events] reduce.EventFetcher (EventFetcher.java:work(77)) - EventFetcher is interrupted.. Returning
+2026-12-01 08:07:41,422 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 7 / 7 copied.
+2026-12-01 08:07:41,422 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(699)) - finalMerge called with 7 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:07:41,454 INFO  [pool-4-thread-2] mapred.Merger (Merger.java:merge(607)) - Merging 7 sorted segments
+2026-12-01 08:07:41,454 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(607)) - Merging 7 sorted segments
+2026-12-01 08:07:41,455 INFO  [pool-4-thread-2] mapred.Merger (Merger.java:merge(706)) - Down to the last merge-pass, with 7 segments left of total size: 1854 bytes
+2026-12-01 08:07:41,455 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(706)) - Down to the last merge-pass, with 7 segments left of total size: 1119 bytes
+2026-12-01 08:07:41,469 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(768)) - Merged 7 segments, 1252 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:07:41,469 INFO  [pool-4-thread-2] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(768)) - Merged 7 segments, 1938 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:07:41,489 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(798)) - Merging 1 files, 1244 bytes from disk
+2026-12-01 08:07:41,490 INFO  [pool-4-thread-2] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(798)) - Merging 1 files, 1930 bytes from disk
+2026-12-01 08:07:41,491 INFO  [pool-4-thread-2] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(813)) - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:07:41,491 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(813)) - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:07:41,492 INFO  [pool-4-thread-2] mapred.Merger (Merger.java:merge(607)) - Merging 1 sorted segments
+2026-12-01 08:07:41,492 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(607)) - Merging 1 sorted segments
+2026-12-01 08:07:41,503 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(706)) - Down to the last merge-pass, with 1 segments left of total size: 1221 bytes
+2026-12-01 08:07:41,503 INFO  [pool-4-thread-2] mapred.Merger (Merger.java:merge(706)) - Down to the last merge-pass, with 1 segments left of total size: 1914 bytes
+2026-12-01 08:07:41,504 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 7 / 7 copied.
+2026-12-01 08:07:41,504 INFO  [pool-4-thread-2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 7 / 7 copied.
+2026-12-01 08:07:41,519 INFO  [pool-4-thread-2] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, reducer.py]
+2026-12-01 08:07:41,519 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, reducer.py]
+2026-12-01 08:07:41,521 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:41,521 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:41,521 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:07:41,521 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:07:41,521 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:41,522 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:41,522 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:41,522 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:41,522 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:41,522 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:41,523 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:41,523 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:41,523 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:41,523 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:41,523 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:41,524 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:41,524 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:41,524 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:41,524 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:07:41,524 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:07:41,525 INFO  [pool-4-thread-2] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:41,525 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:41,560 INFO  [pool-4-thread-2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:41,560 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:41,560 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:41,560 INFO  [pool-4-thread-2] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:41,573 INFO  [Thread-105] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=55/1
+2026-12-01 08:07:41,573 INFO  [Thread-104] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=72/1
+2026-12-01 08:07:41,574 INFO  [Thread-107] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:41,575 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:41,575 INFO  [Thread-106] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:41,576 INFO  [pool-4-thread-2] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:41,578 INFO  [pool-4-thread-1] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_r_000000_0 is done. And is in the process of committing
+2026-12-01 08:07:41,579 INFO  [pool-4-thread-2] mapred.Task (Task.java:done(1245)) - Task:attempt_local310739971_0001_r_000001_0 is done. And is in the process of committing
+2026-12-01 08:07:41,585 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 7 / 7 copied.
+2026-12-01 08:07:41,585 INFO  [pool-4-thread-1] mapred.Task (Task.java:commit(1422)) - Task attempt_local310739971_0001_r_000000_0 is allowed to commit now
+2026-12-01 08:07:41,586 INFO  [pool-4-thread-2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 7 / 7 copied.
+2026-12-01 08:07:41,586 INFO  [pool-4-thread-2] mapred.Task (Task.java:commit(1422)) - Task attempt_local310739971_0001_r_000001_0 is allowed to commit now
+2026-12-01 08:07:41,623 INFO  [pool-4-thread-2] output.FileOutputCommitter (FileOutputCommitter.java:commitTask(614)) - Saved output of task 'attempt_local310739971_0001_r_000001_0' to file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views_stage1
+2026-12-01 08:07:41,623 INFO  [pool-4-thread-2] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=72/1 > reduce
+2026-12-01 08:07:41,624 INFO  [pool-4-thread-2] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_r_000001_0' done.
+2026-12-01 08:07:41,624 INFO  [pool-4-thread-2] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_r_000001_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=209236342
+		FILE: Number of bytes written=896694
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=11
+		Reduce shuffle bytes=1966
+		Reduce input records=72
+		Reduce output records=11
+		Spilled Records=72
+		Shuffled Maps =7
+		Failed Shuffles=0
+		Merged Map outputs=7
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=754974720
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=298
+2026-12-01 08:07:41,624 INFO  [pool-4-thread-2] mapred.LocalJobRunner (LocalJobRunner.java:run(354)) - Finishing task: attempt_local310739971_0001_r_000001_0
+2026-12-01 08:07:41,625 INFO  [pool-4-thread-1] output.FileOutputCommitter (FileOutputCommitter.java:commitTask(614)) - Saved output of task 'attempt_local310739971_0001_r_000000_0' to file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views_stage1
+2026-12-01 08:07:41,625 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=55/1 > reduce
+2026-12-01 08:07:41,626 INFO  [pool-4-thread-1] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local310739971_0001_r_000000_0' done.
+2026-12-01 08:07:41,626 INFO  [pool-4-thread-1] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local310739971_0001_r_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=209236342
+		FILE: Number of bytes written=896694
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=8
+		Reduce shuffle bytes=1280
+		Reduce input records=55
+		Reduce output records=8
+		Spilled Records=55
+		Shuffled Maps =7
+		Failed Shuffles=0
+		Merged Map outputs=7
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=754974720
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=473
+2026-12-01 08:07:41,626 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:run(354)) - Finishing task: attempt_local310739971_0001_r_000000_0
+2026-12-01 08:07:41,626 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(487)) - reduce task executor complete.
+2026-12-01 08:07:41,819 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 100% reduce 100%
+2026-12-01 08:07:42,821 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1765)) - Job job_local310739971_0001 completed successfully
+2026-12-01 08:07:42,841 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1772)) - Counters: 30
+	File System Counters
+		FILE: Number of bytes read=1539345604
+		FILE: Number of bytes written=8035491
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=5070721
+		Map output records=5070721
+		Map output bytes=85405329
+		Map output materialized bytes=3246
+		Input split bytes=1169
+		Combine input records=5070721
+		Combine output records=127
+		Reduce input groups=19
+		Reduce shuffle bytes=3246
+		Reduce input records=127
+		Reduce output records=19
+		Spilled Records=254
+		Shuffled Maps =14
+		Failed Shuffles=0
+		Merged Map outputs=14
+		GC time elapsed (ms)=99
+		Total committed heap usage (bytes)=5895094272
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=461495338
+	File Output Format Counters 
+		Bytes Written=771
+2026-12-01 08:07:42,841 INFO  [main] streaming.StreamJob (StreamJob.java:submitAndMonitorJob(1029)) - Output directory: /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views_stage1
+Hadoop 04_category_views stage 2
+WARNING: log4j.properties is not found. HADOOP_CONF_DIR may be incomplete.
+2026-12-01 08:07:50,547 WARN  [main] impl.MetricsSystemImpl (MetricsSystemImpl.java:init(151)) - JobTracker metrics system already initialized!
+2026-12-01 08:07:51,042 INFO  [main] mapred.FileInputFormat (FileInputFormat.java:listStatus(267)) - Total input files to process : 2
+2026-12-01 08:07:51,082 INFO  [main] mapreduce.JobSubmitter (JobSubmitter.java:submitJobInternal(203)) - number of splits:2
+2026-12-01 08:07:51,271 INFO  [main] mapreduce.JobSubmitter (JobSubmitter.java:printTokens(299)) - Submitting tokens for job: job_local796550656_0001
+2026-12-01 08:07:51,274 INFO  [main] mapreduce.JobSubmitter (JobSubmitter.java:printTokens(300)) - Executing with tokens: []
+2026-12-01 08:07:51,895 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:symlink(198)) - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local796550656_0001_7e5b5856-7caf-4e68-ae3d-b754f0c46d31/rank_mapper.py <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/rank_mapper.py
+2026-12-01 08:07:51,907 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:setup(162)) - Localized file:/tmp/youtube-lab-1000-a6c04e03e4a4/hadoop/04_category_views/rank_mapper.py as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local796550656_0001_7e5b5856-7caf-4e68-ae3d-b754f0c46d31/rank_mapper.py
+2026-12-01 08:07:52,065 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:symlink(198)) - Creating symlink: /tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local796550656_0001_c8eebce9-db66-40fd-a268-b723efd2a22f/rank_reducer.py <- /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/rank_reducer.py
+2026-12-01 08:07:52,076 INFO  [main] mapred.LocalDistributedCacheManager (LocalDistributedCacheManager.java:setup(162)) - Localized file:/tmp/youtube-lab-1000-a6c04e03e4a4/hadoop/04_category_views/rank_reducer.py as file:/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/mapreduce/job_local796550656_0001_c8eebce9-db66-40fd-a268-b723efd2a22f/rank_reducer.py
+2026-12-01 08:07:52,247 INFO  [main] mapreduce.Job (Job.java:submit(1681)) - The url to track the job: http://localhost:8080/
+2026-12-01 08:07:52,250 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:createOutputCommitter(502)) - OutputCommitter set in config null
+2026-12-01 08:07:52,250 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1726)) - Running job: job_local796550656_0001
+2026-12-01 08:07:52,253 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:createOutputCommitter(520)) - OutputCommitter is org.apache.hadoop.mapred.FileOutputCommitter
+2026-12-01 08:07:52,258 INFO  [Thread-4] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:52,260 INFO  [Thread-4] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:52,388 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(479)) - Waiting for map tasks
+2026-12-01 08:07:52,397 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local796550656_0001_m_000000_0
+2026-12-01 08:07:52,397 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:run(253)) - Starting task: attempt_local796550656_0001_m_000001_0
+2026-12-01 08:07:52,479 INFO  [LocalJobRunner Map Task Executor #1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:52,479 INFO  [LocalJobRunner Map Task Executor #0] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:52,480 INFO  [LocalJobRunner Map Task Executor #1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:52,480 INFO  [LocalJobRunner Map Task Executor #0] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:52,522 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:52,522 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:52,554 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views_stage1/part-00000:0+171
+2026-12-01 08:07:52,554 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:updateJobWithSplit(499)) - Processing split: file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views_stage1/part-00001:0+278
+2026-12-01 08:07:52,600 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 1
+2026-12-01 08:07:52,600 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:runOldMapper(453)) - numReduceTasks: 1
+2026-12-01 08:07:52,685 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:52,685 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:setEquator(1231)) - (EQUATOR) 0 kvi 16777212(67108848)
+2026-12-01 08:07:52,686 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:52,686 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1024)) - mapreduce.task.io.sort.mb: 64
+2026-12-01 08:07:52,687 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:52,686 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1025)) - soft limit at 53687092
+2026-12-01 08:07:52,687 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:52,687 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1026)) - bufstart = 0; bufvoid = 67108864
+2026-12-01 08:07:52,688 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:52,687 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:init(1027)) - kvstart = 16777212; length = 4194304
+2026-12-01 08:07:52,696 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:52,696 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:createSortingCollector(411)) - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-01 08:07:52,715 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, rank_mapper.py]
+2026-12-01 08:07:52,716 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, rank_mapper.py]
+2026-12-01 08:07:52,719 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:52,719 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:52,724 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:52,724 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:52,730 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:52,733 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-01 08:07:52,733 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:52,734 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-01 08:07:52,734 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:52,734 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:52,735 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:52,735 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:52,737 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:52,737 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-01 08:07:52,738 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:52,738 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:52,738 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:52,738 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:52,739 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:52,739 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:52,739 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:52,740 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:52,740 INFO  [LocalJobRunner Map Task Executor #0] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:52,740 INFO  [LocalJobRunner Map Task Executor #1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:52,776 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:52,776 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:52,777 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:52,801 INFO  [Thread-24] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:52,801 INFO  [Thread-23] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:52,802 INFO  [Thread-22] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=8/1
+2026-12-01 08:07:52,802 INFO  [Thread-21] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=11/1
+2026-12-01 08:07:52,803 INFO  [LocalJobRunner Map Task Executor #1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:52,803 INFO  [LocalJobRunner Map Task Executor #0] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:52,810 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:52,810 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:52,811 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:52,811 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 
+2026-12-01 08:07:52,811 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 203; bufvoid = 67108864
+2026-12-01 08:07:52,811 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1488)) - Starting flush of map output
+2026-12-01 08:07:52,812 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1510)) - Spilling map output
+2026-12-01 08:07:52,812 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1511)) - bufstart = 0; bufend = 322; bufvoid = 67108864
+2026-12-01 08:07:52,815 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 16777172(67108688); length = 41/4194304
+2026-12-01 08:07:52,815 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:flush(1513)) - kvstart = 16777212(67108848); kvend = 16777184(67108736); length = 29/4194304
+2026-12-01 08:07:52,875 INFO  [LocalJobRunner Map Task Executor #1] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:52,875 INFO  [LocalJobRunner Map Task Executor #0] mapred.MapTask (MapTask.java:sortAndSpill(1711)) - Finished spill 0
+2026-12-01 08:07:52,956 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:done(1245)) - Task:attempt_local796550656_0001_m_000000_0 is done. And is in the process of committing
+2026-12-01 08:07:52,956 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:done(1245)) - Task:attempt_local796550656_0001_m_000001_0 is done. And is in the process of committing
+2026-12-01 08:07:52,981 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=11/1
+2026-12-01 08:07:52,981 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local796550656_0001_m_000000_0' done.
+2026-12-01 08:07:52,995 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=8/1
+2026-12-01 08:07:52,995 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local796550656_0001_m_000001_0' done.
+2026-12-01 08:07:53,017 INFO  [LocalJobRunner Map Task Executor #0] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local796550656_0001_m_000000_0: Counters: 17
+	File System Counters
+		FILE: Number of bytes read=147022
+		FILE: Number of bytes written=887270
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=11
+		Map output records=11
+		Map output bytes=322
+		Map output materialized bytes=350
+		Input split bytes=216
+		Combine input records=0
+		Spilled Records=11
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=12
+		Total committed heap usage (bytes)=291504128
+	File Input Format Counters 
+		Bytes Read=477
+2026-12-01 08:07:53,017 INFO  [LocalJobRunner Map Task Executor #1] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local796550656_0001_m_000001_0: Counters: 17
+	File System Counters
+		FILE: Number of bytes read=147022
+		FILE: Number of bytes written=887270
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=8
+		Map output records=8
+		Map output bytes=203
+		Map output materialized bytes=225
+		Input split bytes=216
+		Combine input records=0
+		Spilled Records=8
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=12
+		Total committed heap usage (bytes)=291504128
+	File Input Format Counters 
+		Bytes Read=477
+2026-12-01 08:07:53,018 INFO  [LocalJobRunner Map Task Executor #0] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local796550656_0001_m_000000_0
+2026-12-01 08:07:53,020 INFO  [LocalJobRunner Map Task Executor #1] mapred.LocalJobRunner (LocalJobRunner.java:run(278)) - Finishing task: attempt_local796550656_0001_m_000001_0
+2026-12-01 08:07:53,020 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(487)) - map task executor complete.
+2026-12-01 08:07:53,026 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(479)) - Waiting for reduce tasks
+2026-12-01 08:07:53,026 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:run(331)) - Starting task: attempt_local796550656_0001_r_000000_0
+2026-12-01 08:07:53,048 INFO  [pool-4-thread-1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(142)) - File Output Committer Algorithm version is 2
+2026-12-01 08:07:53,048 INFO  [pool-4-thread-1] output.FileOutputCommitter (FileOutputCommitter.java:<init>(157)) - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-01 08:07:53,049 INFO  [pool-4-thread-1] mapred.Task (Task.java:initialize(627)) -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-01 08:07:53,060 INFO  [pool-4-thread-1] mapred.ReduceTask (ReduceTask.java:run(363)) - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@153c763b
+2026-12-01 08:07:53,064 WARN  [pool-4-thread-1] impl.MetricsSystemImpl (MetricsSystemImpl.java:init(151)) - JobTracker metrics system already initialized!
+2026-12-01 08:07:53,111 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:<init>(208)) - MergerManager: memoryLimit=1811519872, maxSingleShuffleLimit=452879968, mergeThreshold=1195603200, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-01 08:07:53,115 INFO  [EventFetcher for fetching Map Completion Events] reduce.EventFetcher (EventFetcher.java:work(62)) - attempt_local796550656_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-01 08:07:53,264 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1747)) - Job job_local796550656_0001 running in uber mode : false
+2026-12-01 08:07:53,266 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 100% reduce 0%
+2026-12-01 08:07:53,269 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local796550656_0001_m_000000_0 decomp: 346 len: 350 to MEMORY
+2026-12-01 08:07:53,296 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 346 bytes from map-output for attempt_local796550656_0001_m_000000_0
+2026-12-01 08:07:53,303 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 346, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->346
+2026-12-01 08:07:53,390 INFO  [localfetcher#1] reduce.LocalFetcher (LocalFetcher.java:copyMapOutput(147)) - localfetcher#1 about to shuffle output of map attempt_local796550656_0001_m_000001_0 decomp: 221 len: 225 to MEMORY
+2026-12-01 08:07:53,412 INFO  [localfetcher#1] reduce.InMemoryMapOutput (InMemoryMapOutput.java:doShuffle(94)) - Read 221 bytes from map-output for attempt_local796550656_0001_m_000001_0
+2026-12-01 08:07:53,413 INFO  [localfetcher#1] reduce.MergeManagerImpl (MergeManagerImpl.java:closeInMemoryFile(323)) - closeInMemoryFile -> map-output of size: 221, inMemoryMapOutputs.size() -> 2, commitMemory -> 346, usedMemory ->567
+2026-12-01 08:07:53,414 INFO  [EventFetcher for fetching Map Completion Events] reduce.EventFetcher (EventFetcher.java:work(77)) - EventFetcher is interrupted.. Returning
+2026-12-01 08:07:53,414 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 2 / 2 copied.
+2026-12-01 08:07:53,415 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(699)) - finalMerge called with 2 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-01 08:07:53,499 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(607)) - Merging 2 sorted segments
+2026-12-01 08:07:53,500 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(706)) - Down to the last merge-pass, with 2 segments left of total size: 555 bytes
+2026-12-01 08:07:53,529 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(768)) - Merged 2 segments, 567 bytes to disk to satisfy reduce memory limit
+2026-12-01 08:07:53,565 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(798)) - Merging 1 files, 569 bytes from disk
+2026-12-01 08:07:53,568 INFO  [pool-4-thread-1] reduce.MergeManagerImpl (MergeManagerImpl.java:finalMerge(813)) - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-01 08:07:53,568 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(607)) - Merging 1 sorted segments
+2026-12-01 08:07:53,588 INFO  [pool-4-thread-1] mapred.Merger (Merger.java:merge(706)) - Down to the last merge-pass, with 1 segments left of total size: 559 bytes
+2026-12-01 08:07:53,589 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 2 / 2 copied.
+2026-12-01 08:07:53,606 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:configure(200)) - PipeMapRed exec [/tmp/youtube-lab-1000-a6c04e03e4a4/.venv/bin/python3, rank_reducer.py]
+2026-12-01 08:07:53,609 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-01 08:07:53,609 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-01 08:07:53,610 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-01 08:07:53,610 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-01 08:07:53,611 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-01 08:07:53,611 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-01 08:07:53,612 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-01 08:07:53,612 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-01 08:07:53,612 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-01 08:07:53,613 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-01 08:07:53,613 INFO  [pool-4-thread-1] Configuration.deprecation (Configuration.java:logDeprecation(412)) - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-01 08:07:53,717 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:53,718 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:maybeLogRecord(555)) - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-01 08:07:53,733 INFO  [Thread-31] streaming.PipeMapRed (PipeMapRed.java:work(397)) - Records R/W=19/1
+2026-12-01 08:07:53,733 INFO  [Thread-32] streaming.PipeMapRed (PipeMapRed.java:work(467)) - MRErrorThread done
+2026-12-01 08:07:53,734 INFO  [pool-4-thread-1] streaming.PipeMapRed (PipeMapRed.java:mapRedFinished(545)) - mapRedFinished
+2026-12-01 08:07:53,737 INFO  [pool-4-thread-1] mapred.Task (Task.java:done(1245)) - Task:attempt_local796550656_0001_r_000000_0 is done. And is in the process of committing
+2026-12-01 08:07:53,753 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - 2 / 2 copied.
+2026-12-01 08:07:53,753 INFO  [pool-4-thread-1] mapred.Task (Task.java:commit(1422)) - Task attempt_local796550656_0001_r_000000_0 is allowed to commit now
+2026-12-01 08:07:53,853 INFO  [pool-4-thread-1] output.FileOutputCommitter (FileOutputCommitter.java:commitTask(614)) - Saved output of task 'attempt_local796550656_0001_r_000000_0' to file:/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views
+2026-12-01 08:07:53,854 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:statusUpdate(635)) - Records R/W=19/1 > reduce
+2026-12-01 08:07:53,855 INFO  [pool-4-thread-1] mapred.Task (Task.java:sendDone(1381)) - Task 'attempt_local796550656_0001_r_000000_0' done.
+2026-12-01 08:07:53,856 INFO  [pool-4-thread-1] mapred.Task (Task.java:done(1277)) - Final Counters for attempt_local796550656_0001_r_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=148230
+		FILE: Number of bytes written=888084
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=1
+		Reduce shuffle bytes=575
+		Reduce input records=19
+		Reduce output records=10
+		Spilled Records=19
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=291504128
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=245
+2026-12-01 08:07:53,857 INFO  [pool-4-thread-1] mapred.LocalJobRunner (LocalJobRunner.java:run(354)) - Finishing task: attempt_local796550656_0001_r_000000_0
+2026-12-01 08:07:53,857 INFO  [Thread-4] mapred.LocalJobRunner (LocalJobRunner.java:runTasks(487)) - reduce task executor complete.
+2026-12-01 08:07:54,269 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1754)) -  map 100% reduce 100%
+2026-12-01 08:07:54,270 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1765)) - Job job_local796550656_0001 completed successfully
+2026-12-01 08:07:54,290 INFO  [main] mapreduce.Job (Job.java:monitorAndPrintJob(1772)) - Counters: 30
+	File System Counters
+		FILE: Number of bytes read=442274
+		FILE: Number of bytes written=2662624
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+	Map-Reduce Framework
+		Map input records=19
+		Map output records=19
+		Map output bytes=525
+		Map output materialized bytes=575
+		Input split bytes=432
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=1
+		Reduce shuffle bytes=575
+		Reduce input records=19
+		Reduce output records=10
+		Spilled Records=38
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=24
+		Total committed heap usage (bytes)=874512384
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=954
+	File Output Format Counters 
+		Bytes Written=245
+2026-12-01 08:07:54,290 INFO  [main] streaming.StreamJob (StreamJob.java:submitAndMonitorJob(1029)) - Output directory: /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/results/benchmarks/outputs/full/hadoop/04_category_views

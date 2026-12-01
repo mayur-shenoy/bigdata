@@ -1,0 +1,15 @@
+[
+  {
+    "experiment": "single_query",
+    "framework": "hadoop",
+    "input_records": 100000,
+    "input_bytes": 4123503,
+    "execution_mode": "Streaming LocalJobRunner",
+    "configuration": "3 concurrent local maps; 32 MiB splits; 2 aggregation reducers; 1 ranking reducer",
+    "log": "results/benchmarks/logs/100000/hadoop-04_category_views.log",
+    "analysis": "04_category_views",
+    "timing_scope": "process wall time",
+    "elapsed_seconds": 35.511,
+    "output_records": 10
+  }
+]

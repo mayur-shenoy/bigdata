@@ -1,0 +1,11 @@
+full_suite full pig 01_top_viewed
+Traceback (most recent call last):
+  File "/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/benchmarks/run.py", line 156, in <module>
+    main()
+  File "/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/benchmarks/run.py", line 142, in main
+    run(framework, args.experiment, 'full', FULL, audit['accepted'], job)
+  File "/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/benchmarks/run.py", line 89, in run
+    subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['bash', 'pig/run_all.sh', 'data/processed/youtube.tsv', 'results/pig', 'mapreduce', '01_top_viewed']' returned non-zero exit status 3.

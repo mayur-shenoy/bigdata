@@ -1,0 +1,8 @@
+/mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/tests/test_mapreduce.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/tmp63p3ogux/clean.tsv' mode='r' encoding='UTF-8'>
+  rows=[(v,int(w),int(l),int(dis),c,int(y)) for v,w,l,dis,_,c,y in csv.reader(clean.open(),delimiter='\t')]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..
+----------------------------------------------------------------------
+Ran 2 tests in 4.609s
+
+OK

@@ -1,0 +1,28 @@
+Pig Stack Trace
+---------------
+ERROR 2998: Unhandled internal error. org/apache/pig/org/roaringbitmap/RoaringBitmap
+
+java.lang.NoClassDefFoundError: org/apache/pig/org/roaringbitmap/RoaringBitmap
+	at org.apache.pig.impl.util.JarManager$DefaultPigPackages.<clinit>(JarManager.java:71)
+	at org.apache.pig.impl.util.JarManager.getDefaultJars(JarManager.java:211)
+	at org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler.getJob(JobControlCompiler.java:656)
+	at org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.JobControlCompiler.compile(JobControlCompiler.java:336)
+	at org.apache.pig.backend.hadoop.executionengine.mapReduceLayer.MapReduceLauncher.launchPig(MapReduceLauncher.java:222)
+	at org.apache.pig.backend.hadoop.executionengine.HExecutionEngine.launchPig(HExecutionEngine.java:290)
+	at org.apache.pig.PigServer.launchPlan(PigServer.java:1479)
+	at org.apache.pig.PigServer.executeCompiledLogicalPlan(PigServer.java:1464)
+	at org.apache.pig.PigServer.execute(PigServer.java:1453)
+	at org.apache.pig.PigServer.executeBatch(PigServer.java:489)
+	at org.apache.pig.PigServer.executeBatch(PigServer.java:472)
+	at org.apache.pig.tools.grunt.GruntParser.executeBatch(GruntParser.java:172)
+	at org.apache.pig.tools.grunt.GruntParser.parseStopOnError(GruntParser.java:235)
+	at org.apache.pig.tools.grunt.GruntParser.parseStopOnError(GruntParser.java:206)
+	at org.apache.pig.tools.grunt.Grunt.exec(Grunt.java:81)
+	at org.apache.pig.Main.run(Main.java:630)
+	at org.apache.pig.Main.main(Main.java:175)
+Caused by: java.lang.ClassNotFoundException: org.apache.pig.org.roaringbitmap.RoaringBitmap
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(Unknown Source)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(Unknown Source)
+	at java.base/java.lang.ClassLoader.loadClass(Unknown Source)
+	... 17 more
+================================================================================

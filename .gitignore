@@ -1,0 +1,12 @@
+/.runtime/
+/.venv/
+__pycache__/
+*.py[cod]
+*.crc
+*.partial
+
+# Bulk data and intermediate outputs are distributed through the GitHub release.
+/data/raw/reference/
+/data/processed/youtube.tsv
+/data/processed/subsets/
+/results/hadoop/0[123]_*_stage1/

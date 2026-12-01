@@ -1,0 +1,158 @@
+{
+  "read": 5070721,
+  "accepted": 5070721,
+  "invalid": 0,
+  "duplicate": 0,
+  "headers": 0,
+  "distinct_duplicate_ids": 0,
+  "missing_by_field": {
+    "video_id": 0,
+    "views": 0,
+    "likes": 0,
+    "dislikes": 0,
+    "comments": 0,
+    "category": 0,
+    "published_date": 0
+  },
+  "missing_count_scope": "Rows with exactly seven fields, excluding headers",
+  "rejected_by_reason": {},
+  "raw_bytes": 310463718,
+  "cleaned_bytes": 209049298,
+  "raw_schema": [
+    "video_id",
+    "views",
+    "likes",
+    "dislikes",
+    "comments",
+    "category",
+    "published_date"
+  ],
+  "cleaned_schema": {
+    "video_id": "string",
+    "views": "int64",
+    "likes": "int64",
+    "dislikes": "int64",
+    "comments": "int64",
+    "category": "string",
+    "year": "int32"
+  },
+  "delimiter": "tab",
+  "duplicate_policy": "First valid row in filename and row order. Cumulative counts are never added across duplicate observations.",
+  "publication_year_range": [
+    2005,
+    2017
+  ],
+  "categories": {
+    "Autos & Vehicles": 302366,
+    "Comedy": 129116,
+    "Education": 151693,
+    "Entertainment": 671820,
+    "Film & Animation": 232783,
+    "Gaming": 559520,
+    "Howto & Style": 285136,
+    "Movies": 16,
+    "Music": 1010513,
+    "News & Politics": 102837,
+    "Nonprofits & Activism": 35770,
+    "People & Blogs": 634473,
+    "Pets & Animals": 89751,
+    "Sci-Fi/Fantasy": 3,
+    "Science & Technology": 184512,
+    "Shows": 16417,
+    "Sports": 523257,
+    "Trailers": 2221,
+    "Travel & Events": 138517
+  },
+  "files": [
+    {
+      "name": "part-00000",
+      "bytes": 17328172,
+      "records": 283044
+    },
+    {
+      "name": "part-00001",
+      "bytes": 17264613,
+      "records": 281979
+    },
+    {
+      "name": "part-00002",
+      "bytes": 17233980,
+      "records": 281463
+    },
+    {
+      "name": "part-00003",
+      "bytes": 17232185,
+      "records": 281384
+    },
+    {
+      "name": "part-00004",
+      "bytes": 17240254,
+      "records": 281687
+    },
+    {
+      "name": "part-00005",
+      "bytes": 17237546,
+      "records": 281518
+    },
+    {
+      "name": "part-00006",
+      "bytes": 17236272,
+      "records": 281550
+    },
+    {
+      "name": "part-00007",
+      "bytes": 17262388,
+      "records": 281960
+    },
+    {
+      "name": "part-00008",
+      "bytes": 17225818,
+      "records": 281316
+    },
+    {
+      "name": "part-00009",
+      "bytes": 17217237,
+      "records": 281213
+    },
+    {
+      "name": "part-00010",
+      "bytes": 17309492,
+      "records": 282747
+    },
+    {
+      "name": "part-00011",
+      "bytes": 17259573,
+      "records": 281899
+    },
+    {
+      "name": "part-00012",
+      "bytes": 17204676,
+      "records": 281008
+    },
+    {
+      "name": "part-00013",
+      "bytes": 17237701,
+      "records": 281557
+    },
+    {
+      "name": "part-00014",
+      "bytes": 17238538,
+      "records": 281517
+    },
+    {
+      "name": "part-00015",
+      "bytes": 17286689,
+      "records": 282317
+    },
+    {
+      "name": "part-00016",
+      "bytes": 17209890,
+      "records": 281070
+    },
+    {
+      "name": "part-00017",
+      "bytes": 17238694,
+      "records": 281492
+    }
+  ]
+}

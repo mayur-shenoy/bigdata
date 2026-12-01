@@ -1,0 +1,15 @@
+[
+  {
+    "experiment": "full_suite",
+    "framework": "hadoop",
+    "input_records": 5070721,
+    "input_bytes": 209049298,
+    "execution_mode": "Streaming LocalJobRunner",
+    "configuration": "3 concurrent local maps; 32 MiB splits; 2 aggregation reducers; 1 ranking reducer",
+    "log": "results/logs/hadoop-06_category_count.log",
+    "analysis": "06_category_count",
+    "timing_scope": "process wall time",
+    "elapsed_seconds": 18.557,
+    "output_records": 19
+  }
+]

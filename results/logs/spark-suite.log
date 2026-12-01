@@ -1,0 +1,167 @@
+$ spark-submit --master 'local[8]' --driver-memory 4g --driver-java-options -Djava.io.tmpdir=/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp --conf spark.sql.shuffle.partitions=32 --conf spark.local.dir=/tmp/youtube-lab-1000-a6c04e03e4a4/.runtime/tmp/spark spark/analysis.py data/processed/youtube.tsv results/spark
+your 131072x1 screen size is bogus. expect trouble
+26/12/01 07:52:21 INFO SparkContext: Running Spark version 3.5.3
+26/12/01 07:52:21 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/01 07:52:21 INFO SparkContext: Java version 17.0.21.1
+26/12/01 07:52:21 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 07:52:21 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+26/12/01 07:52:21 INFO ResourceUtils: ==============================================================
+26/12/01 07:52:21 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/01 07:52:21 INFO ResourceUtils: ==============================================================
+26/12/01 07:52:21 INFO SparkContext: Submitted application: YouTubeBigDataAnalysis
+26/12/01 07:52:21 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/01 07:52:21 INFO ResourceProfile: Limiting resource is cpu
+26/12/01 07:52:21 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/01 07:52:22 INFO SecurityManager: Changing view acls to: mayur
+26/12/01 07:52:22 INFO SecurityManager: Changing modify acls to: mayur
+26/12/01 07:52:22 INFO SecurityManager: Changing view acls groups to: 
+26/12/01 07:52:22 INFO SecurityManager: Changing modify acls groups to: 
+26/12/01 07:52:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: mayur; groups with view permissions: EMPTY; users with modify permissions: mayur; groups with modify permissions: EMPTY
+26/12/01 07:52:22 INFO Utils: Successfully started service 'sparkDriver' on port 34319.
+26/12/01 07:52:22 INFO SparkEnv: Registering MapOutputTracker
+26/12/01 07:52:22 INFO SparkEnv: Registering BlockManagerMaster
+26/12/01 07:52:22 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/01 07:52:22 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/01 07:52:22 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/01 07:52:22 INFO DiskBlockManager: Created local directory at /mnt/d/All projects/bs case study/YouTube_Hadoop_Pig_Spark_Project/youtube_big_data/.runtime/tmp/spark/blockmgr-05356985-ab1e-4048-a1ca-c99b934f1e23
+26/12/01 07:52:22 INFO MemoryStore: MemoryStore started with capacity 2.2 GiB
+26/12/01 07:52:22 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/01 07:52:22 INFO JettyUtils: Start Jetty 127.0.0.1:4040 for SparkUI
+26/12/01 07:52:23 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/01 07:52:23 INFO Executor: Starting executor ID driver on host localhost
+26/12/01 07:52:23 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/01 07:52:23 INFO Executor: Java version 17.0.21.1
+26/12/01 07:52:23 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/01 07:52:23 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@496fc809 for default.
+26/12/01 07:52:23 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46743.
+26/12/01 07:52:23 INFO NettyBlockTransferService: Server created on localhost:46743
+26/12/01 07:52:23 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/01 07:52:23 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 46743, None)
+26/12/01 07:52:23 INFO BlockManagerMasterEndpoint: Registering block manager localhost:46743 with 2.2 GiB RAM, BlockManagerId(driver, localhost, 46743, None)
+26/12/01 07:52:23 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 46743, None)
+26/12/01 07:52:23 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 46743, None)
+TIMING	session_start	2.417
+Accepted videos: 5,070,721; input partitions: 8
+TIMING	load_and_cache	9.125
+TIMING	01_top_viewed	1.748
+01_top_viewed sample rows:
+nfWlot6h_JM	2219129360
+7PCkvCPvDXk	1991053075
+EgqUJOudrcM	1105827883
+pXRviuL6vMY	1003604659
+hLQl3WQQoQ0	893383943
+VMp55KH_3wo	882541745
+jGflUbPQfW8	743592165
+ktvTqknDobU	697929315
+jofNR_WkoCE	677419211
+orxXlAltFQg	635249552
+TIMING	02_top_liked	1.247
+02_top_liked sample rows:
+nfWlot6h_JM	6259021
+pXRviuL6vMY	6118592
+7PCkvCPvDXk	5804923
+jofNR_WkoCE	4848958
+rtOvBOTyX00	3985639
+ktvTqknDobU	3809258
+hLQl3WQQoQ0	3653590
+YJVmu6yttiw	3310353
+jGflUbPQfW8	3198892
+EgqUJOudrcM	3052674
+TIMING	03_top_disliked	1.019
+03_top_disliked sample rows:
+nfWlot6h_JM	740783
+7PCkvCPvDXk	680791
+jofNR_WkoCE	538764
+orxXlAltFQg	281891
+c2ByEeR9Jbg	268858
+pXRviuL6vMY	220747
+TDwBuPsrSM4	220623
+GVCzdpagXOQ	210517
+kYtGl1dX5qI	197201
+cE3LzPQgQmk	165802
+TIMING	04_category_views	2.950
+04_category_views sample rows:
+Music	117101102364
+Entertainment	48061098051
+People & Blogs	22988304580
+Film & Animation	22318396244
+Gaming	19836498383
+Howto & Style	15975870309
+Sports	13442625403
+Comedy	12330118665
+Autos & Vehicles	9382010751
+Education	9052042626
+TIMING	04_category_views_stage1	2.036
+04_category_views_stage1 sample rows:
+Autos & Vehicles	9382010751
+Comedy	12330118665
+Education	9052042626
+Entertainment	48061098051
+Film & Animation	22318396244
+Gaming	19836498383
+Howto & Style	15975870309
+Movies	270973
+Music	117101102364
+News & Politics	3047176104
+TIMING	05_yearly_categories	3.851
+05_yearly_categories sample rows:
+2005	People & Blogs	43255383
+2006	Music	1766677805
+2007	Music	3871442713
+2008	Music	5100992233
+2009	Music	17758843390
+2010	Music	10778091644
+2011	Music	15393084520
+2012	Music	16003127925
+2013	Music	14802491685
+2014	Music	19450177472
+TIMING	06_category_count	1.326
+06_category_count sample rows:
+Autos & Vehicles	302366
+Comedy	129116
+Education	151693
+Entertainment	671820
+Film & Animation	232783
+Gaming	559520
+Howto & Style	285136
+Movies	16
+Music	1010513
+News & Politics	102837
+TIMING	07_average_views	1.312
+07_average_views sample rows:
+Autos & Vehicles	31028.65649907728
+Comedy	95496.44246259177
+Education	59673.43665165828
+Entertainment	71538.65328659462
+Film & Animation	95876.40095711457
+Gaming	35452.70657527881
+Howto & Style	56028.9486736154
+Movies	16935.8125
+Music	115882.8262120329
+News & Politics	29631.125995507453
+TIMING	08_engagement	1.253
+08_engagement sample rows:
+Autos & Vehicles	0.0023252563420559655
+Comedy	0.007794086302899341
+Education	0.0027362608665647704
+Entertainment	0.004691443332416925
+Film & Animation	0.0032295269880503693
+Gaming	0.012236515201091175
+Howto & Style	0.007135024996778096
+Movies	0.14140892266019123
+Music	0.004335658031824675
+News & Politics	0.003464920844627364
+TIMING	09_yearly_uploads	1.716
+09_yearly_uploads sample rows:
+2005	614
+2006	61343
+2007	211725
+2008	358756
+2009	480531
+2010	565185
+2011	685507
+2012	777269
+2013	806701
+2014	736961
+RDD category totals: [('Music', 117101102364), ('Entertainment', 48061098051), ('People & Blogs', 22988304580), ('Film & Animation', 22318396244), ('Gaming', 19836498383), ('Howto & Style', 15975870309), ('Sports', 13442625403), ('Comedy', 12330118665), ('Autos & Vehicles', 9382010751), ('Education', 9052042626), ('Science & Technology', 6388719446), ('Shows', 6040990198), ('Pets & Animals', 4020385319), ('News & Politics', 3047176104), ('Travel & Events', 2984869425), ('Nonprofits & Activism', 866572214), ('Trailers', 178476114), ('Movies', 270973), ('Sci-Fi/Fantasy', 202146)]
+TIMING	rdd_category_totals	8.350

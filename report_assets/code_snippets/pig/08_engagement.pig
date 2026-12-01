@@ -1,0 +1,10 @@
+videos = LOAD '$INPUT' USING PigStorage('\t') AS (video:chararray, views:long, likes:long, dislikes:long, comments:long, category:chararray, year:int);
+g = GROUP videos BY category;
+totals = FOREACH g GENERATE group AS category, SUM(videos.views) AS views, SUM(videos.likes) AS likes;
+defined = FILTER totals BY views > 0L;
+undefined = FILTER totals BY views == 0L;
+ratios = FOREACH defined GENERATE category, (double)likes / (double)views AS metric;
+missing = FOREACH undefined GENERATE category, (double)null AS metric;
+result = UNION ratios, missing;
+final = ORDER result BY category ASC;
+STORE final INTO '$OUTPUT' USING PigStorage('\t');

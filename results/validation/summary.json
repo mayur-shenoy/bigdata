@@ -1,0 +1,10 @@
+{
+  "cleaned_records": 5070721,
+  "cleaned_sha256": "95ea2e008c8c3bbc6f1c9b4047884efaf8464c918d309a6f0cb557452202e747",
+  "checks": 60,
+  "matched": 60,
+  "failures": [],
+  "numeric_rule": "Exact integers, absolute tolerance 5.1e-7 and relative tolerance 1e-12 for ratios and averages.",
+  "ranking_rule": "Check both row order and values. Descending metric, then ascending video ID or category.",
+  "includes_benchmark_outputs": true
+}

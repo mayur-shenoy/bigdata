@@ -1,0 +1,15 @@
+[
+  {
+    "experiment": "full_suite",
+    "framework": "pig",
+    "input_records": 5070721,
+    "input_bytes": 209049298,
+    "execution_mode": "MAPREDUCE / LocalJobRunner",
+    "configuration": "Pig 0.18.0; Hadoop LocalJobRunner; 2.5 GB Java heap",
+    "log": "results/logs/pig-06_category_count.log",
+    "analysis": "06_category_count",
+    "timing_scope": "process wall time",
+    "elapsed_seconds": 44.105,
+    "output_records": 19
+  }
+]

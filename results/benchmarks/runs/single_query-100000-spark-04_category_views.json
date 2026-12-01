@@ -1,0 +1,54 @@
+[
+  {
+    "experiment": "single_query",
+    "framework": "spark",
+    "input_records": 100000,
+    "input_bytes": 4123503,
+    "execution_mode": "local[8]",
+    "configuration": "PySpark 3.5.3; 4 GB driver; 32 shuffle partitions; adaptive execution",
+    "log": "results/benchmarks/logs/100000/spark-04_category_views.log",
+    "analysis": "04_category_views",
+    "timing_scope": "process wall time",
+    "elapsed_seconds": 30.664,
+    "output_records": 10
+  },
+  {
+    "experiment": "single_query",
+    "framework": "spark",
+    "input_records": 100000,
+    "input_bytes": 4123503,
+    "execution_mode": "local[8]",
+    "configuration": "PySpark 3.5.3; 4 GB driver; 32 shuffle partitions; adaptive execution; cold query",
+    "log": "results/benchmarks/logs/100000/spark-04_category_views.log",
+    "analysis": "session_start",
+    "timing_scope": "in application",
+    "elapsed_seconds": 2.432,
+    "output_records": ""
+  },
+  {
+    "experiment": "single_query",
+    "framework": "spark",
+    "input_records": 100000,
+    "input_bytes": 4123503,
+    "execution_mode": "local[8]",
+    "configuration": "PySpark 3.5.3; 4 GB driver; 32 shuffle partitions; adaptive execution; cold query",
+    "log": "results/benchmarks/logs/100000/spark-04_category_views.log",
+    "analysis": "04_category_views",
+    "timing_scope": "in application",
+    "elapsed_seconds": 4.687,
+    "output_records": 10
+  },
+  {
+    "experiment": "single_query",
+    "framework": "spark",
+    "input_records": 100000,
+    "input_bytes": 4123503,
+    "execution_mode": "local[8]",
+    "configuration": "PySpark 3.5.3; 4 GB driver; 32 shuffle partitions; adaptive execution; cold query",
+    "log": "results/benchmarks/logs/100000/spark-04_category_views.log",
+    "analysis": "04_category_views_stage1",
+    "timing_scope": "in application",
+    "elapsed_seconds": 1.559,
+    "output_records": ""
+  }
+]
