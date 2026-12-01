@@ -18,13 +18,24 @@ CONFIG = {
     'pig': 'Pig 0.18.0; Hadoop LocalJobRunner; 2.5 GB Java heap',
     'spark': 'PySpark 3.5.3; 4 GB driver; 32 shuffle partitions; adaptive execution',
 }
-SPARK_COMMAND = [
-    'spark-submit', '--master', 'local[8]', '--driver-memory', '4g',
-    '--driver-java-options', f'-Djava.io.tmpdir={os.environ.get("TMPDIR", "/tmp")}',
-    '--conf', 'spark.sql.shuffle.partitions=32',
-    '--conf', f'spark.local.dir={os.environ.get("TMPDIR", "/tmp")}/spark',
-    'spark/analysis.py',
-]
+
+
+def engine_command(framework, source, output, job=None):
+    if framework == 'spark':
+        temp_dir = os.environ.get('TMPDIR', '/tmp')
+        command = [
+            'spark-submit', '--master', 'local[8]', '--driver-memory', '4g',
+            '--driver-java-options', f'-Djava.io.tmpdir={temp_dir}',
+            '--conf', 'spark.sql.shuffle.partitions=32',
+            '--conf', f'spark.local.dir={temp_dir}/spark',
+            'spark/analysis.py', str(source), str(output),
+        ]
+        if job:
+            command += ['--job', job]
+        return command
+    script, mode = ('hadoop/run_hadoop.sh', 'local') if framework == 'hadoop' else ('pig/run_all.sh', 'mapreduce')
+    command = ['bash', script, str(source), str(output), mode]
+    return command + [job] if job else command
 
 
 def subsets():
@@ -74,13 +85,7 @@ def run(framework, experiment, size, source, input_rows, job=None):
     log_dir.mkdir(parents=True, exist_ok=True)
     log_path = log_dir / f'{framework}-{tag}.log'
     timing.parent.mkdir(parents=True, exist_ok=True)
-    if framework == 'spark':
-        command = SPARK_COMMAND + [str(source), str(output)]
-        if job:
-            command += ['--job', job]
-    else:
-        script, mode = ('hadoop/run_hadoop.sh', 'local') if framework == 'hadoop' else ('pig/run_all.sh', 'mapreduce')
-        command = ['bash', script, str(source), str(output), mode, job]
+    command = engine_command(framework, source, output, job)
     print(f'{experiment} {size} {framework} {tag}', flush=True)
     with log_path.open('w', encoding='utf-8') as log:
         log.write('$ ' + shlex.join(command) + '\n')

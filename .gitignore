@@ -10,3 +10,4 @@ __pycache__/
 /data/processed/youtube.tsv
 /data/processed/subsets/
 /results/hadoop/0[123]_*_stage1/
+/results/demo/

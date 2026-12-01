@@ -43,6 +43,22 @@ The runtimes, caches, scratch space and results live under the project on D:. Ac
 
 Hadoop Streaming runs through `LocalJobRunner` with `file:///`. Pig uses `-x mapreduce` and compiles Pig Latin to jobs on the same local Hadoop runner. HDFS and YARN services are optional. Spark uses `local[8]`, a 4 GB driver and 32 shuffle partitions because WSL exposed 9.6 GiB RAM. The project uses CPU processing.
 
+## Quick demo
+
+From the project folder, run the same command in PowerShell or Ubuntu:
+
+    python run_demo.py
+
+The runner uses WSL2 Ubuntu and compares job 04 across Hadoop Streaming, Pig MapReduce, and
+PySpark on 100,000 real videos. It prints the verified top ten and saves the three logs and
+a JSON summary to a fresh folder under results/demo/. Each run takes about two minutes on
+the original workstation. Use python3 in Ubuntu if python is unavailable.
+
+On a fresh clone, run bash bootstrap.sh in Ubuntu once and extract the cleaned-dataset or
+benchmark-input archive from the release. The runner uses the saved 100,000-row subset when
+present. With only the full cleaned TSV, it prepares the same prefix for the demo.
+
+
 ## Run in Ubuntu
 
 ```bash
